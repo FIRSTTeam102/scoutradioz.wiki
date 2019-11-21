@@ -1,4 +1,4 @@
-# Server notes
+# Function notes
 ### This is for _custom_ properties of `req` and `res`, and other notes for the primary function workflow. 
 
 [https://expressjs.com/en/4x/api.html](https://expressjs.com/en/4x/api.html)
