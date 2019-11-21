@@ -11,6 +11,9 @@
   * **shortagent**: Object containing ip, device, os, and browser of the request useragent.
   * **requestTime**: System time of the start of the current request. Used for logging/performance tracking.
 * **res**: Response and response-related custom methods.
+  * **redirect**: Built-in function to redirect user. To send user an alert card, use custom query:
+    * alert: Message to alert user. Usage: `res.redirect('/path/to/redirect?alert=Hello world.');` Note: Spaces and special characters are automatically URL encoded.
+    * type: Type of notification card to display. (See [[Front-end classes]] for more info.) Usage: `res.redirect('/path/to/redirect?alert=Uh oh, error!&type=error')`
 ### Middleware
 Custom middleware functions are located inside `helpers/usefunctions.js`. This is to reduce clutter inside `app.js`.
 ### Database
