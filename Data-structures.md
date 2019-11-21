@@ -29,10 +29,10 @@
   * **default_password**: Hashed password that everyone must enter to log in to the organization, whether they have a password or not.
   * **config**: (Object) Configuration settings for the organization. This will probably be very populated at some point.
     * **subteams**: (Array) The list of subteams in this organization. Every element is:
-      * **(Object)
+      * (Object)
         * **subteam_key**: Unique key for this subteam. Users have it under org_info/subteam_key.
         * **label**: User-friendly label for the subteam that displays on webpages.
     * **classes**: (Array) The list of classes in this organization (e.g. freshman, senior, mentor, parent) Every element is:
-      * **(Object)
+      * (Object)
         * **class_key**: Unique key for this class. Users have it under org_info/class_key.
         * **label**: User-friendly label for the class that displays on webpages.
