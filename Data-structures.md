@@ -12,7 +12,7 @@
   * **event_info**: (Object) Info about the user that's tied to the current event.
     * **present**: (true/false) Whether this person is present at the current event.
     * **assigned**: (true/false) Whether this person is assigned to a team at the current event.
-  * **visible (true/false) Whether the user shows up on lists (e.g. member management, login)
+  * **visible**: (true/false) Whether the user shows up on lists (e.g. member management, login)
 
 ## Roles
   * **_id**: (ObjectID) Inherent Mongo object property
