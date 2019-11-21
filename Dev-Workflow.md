@@ -1,4 +1,15 @@
-Includes references to shortcuts on _GEARHEADS-8_
+
+# Visual Studio Code
+1. Open **Visual Studio Code**
+1. _If ScoringApp-Serverless is not already open:_ **File > Open Folder** or **Ctrl + K, Ctrl + O;** then open the folder containing this repository
+1. **Ctrl + `** to open terminal
+   1. Make sure either PowerShell or cmd is selected in the dropdown
+   1. Enter `mongod` to run the database
+   1. If you get an error: Check C:\data\db. If it does not exist, create it.
+1. Add a new terminal (**Ctrl + Shift + `** or the **+** next to dropdown)
+   1. Enter `npm install` if there are any new packages to install
+   1. Enter `nodemon www`
+1. To edit files, browse in the Explorer tab (**Ctrl + Shift + E**) and open by left-clicking once.
 
 # Notepad++ and CMD windows
 1. Open **SourceTree**
@@ -16,18 +27,6 @@ Includes references to shortcuts on _GEARHEADS-8_
    1. Enter nodemon start
 1. To edit files, open whatever you need in Notepad++.
 
-# Visual Studio Code
-1. Open **Visual Studio Code**
-1. _If ScoringApp-2018 is not already open:_ **File > Open Folder** or **Ctrl + K, Ctrl + O;** then open C:\users\Team102\workspace\ScoringApp-2018
-1. **Ctrl + `** to open terminal
-   1. Make sure either PowerShell or cmd is selected in the dropdown
-   1. Enter `mongod` to run the database
-   1. If you get an error: Check C:\data\db. If it does not exist, create it.
-1. Add a new terminal (**Ctrl + Shift + `** or the **+** next to dropdown)
-   1. Enter `npm install` if there are any new packages to install
-   1. Enter `nodemon start`
-1. To edit files, browse in the Explorer tab (**Ctrl + Shift + E**) and open by left-clicking once.
-
 # If you need to update the database
 1. Stop `mongod` if it's running
 1. Delete the contents of C:\data\db.
@@ -40,4 +39,3 @@ Includes references to shortcuts on _GEARHEADS-8_
 ---
 
 # Notes
-- Inside the root of the server's directory lies a `.dbUser` file. It contains, in JSON format, a `username` and `password` for the app to access the database. For security purposes, it is not uploaded to github.
