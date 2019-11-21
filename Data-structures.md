@@ -5,13 +5,13 @@
   * **role_key**: Key for the user's role (for permissions). Must exist in roles collection.
   * **password**: Either hashed password of the user's choice, or "default." If it's set to "default", then login will be compared to the hashed password matching the user's org_key in the orgs collection.
   * **org_info**: (Object) Info about the user that's tied to their organization.
-    * ** subteam_key**: Key for the user's subteam. Must exist in orgs collection, under config/members/subteams
-    * ** class_key**: Key for the user's class (grade, mentor, etc). Must exist in orgs collection, under config/members/classes
-    * ** years**: Number of years the user has been in the organization / FIRST team.
-    * ** seniority**: Number that's been dynamically created for use in scoutingpairs. (Mike, feel free to add more detail if you'd like
+    * **subteam_key**: Key for the user's subteam. Must exist in orgs collection, under config/members/subteams
+    * **class_key**: Key for the user's class (grade, mentor, etc). Must exist in orgs collection, under config/members/classes
+    * **years**: Number of years the user has been in the organization / FIRST team.
+    * **seniority**: Number that's been dynamically created for use in scoutingpairs. (Mike, feel free to add more detail if you'd like
   * **event_info**: (Object) Info about the user that's tied to the current event.
-    * ** present**: (true/false) Whether this person is present at the current event.
-    * ** assigned**: (true/false) Whether this person is assigned to a team at the current event.
+    * **present**: (true/false) Whether this person is present at the current event.
+    * **assigned**: (true/false) Whether this person is assigned to a team at the current event.
   * **visible (true/false) Whether the user shows up on lists (e.g. member management, login)
 
 ## Roles
