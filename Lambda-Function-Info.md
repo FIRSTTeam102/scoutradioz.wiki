@@ -10,5 +10,6 @@
     * name: Name of current event 
   * **authenticate**: Custom method to check if a user is authenticated to access a page.
     * parameter accessLevel (int): Access level of page. (See .env for the values of accessLevel)
+  * **shortagent**: Object containing ip, device, os, and browser of the request useragent.
 * **res**: Response and response-related custom methods.
 * **Lambda information**
