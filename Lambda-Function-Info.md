@@ -1,6 +1,6 @@
 # Function notes
-### This is for _custom_ properties of `req` and `res`, and other notes for the primary function workflow. 
 
+### Custom properties of Express objects
 [https://expressjs.com/en/4x/api.html](https://expressjs.com/en/4x/api.html)
 * **req**: Request and request-related custom methods.
   * **user**: Logged-in user.
@@ -13,4 +13,9 @@
   * **shortagent**: Object containing ip, device, os, and browser of the request useragent.
   * **requestTime**: System time of the start of the current request. Used for logging/performance tracking.
 * **res**: Response and response-related custom methods.
-* **Lambda information**
+### Middleware
+Custom middleware functions are located inside `helpers/usefunctions.js`. This is to reduce clutter inside `app.js`.
+### Database
+Database utilities are located inside `utilities.js`. The module wraps database calls into async functions, without needing to manually define collections inside every route.
+Each method inside `utilities.js` is documented with jsdoc.
+* Sample usage: `const teams = await utilities.find('teams', {}, {$sort: {team_number: 1}});`
