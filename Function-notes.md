@@ -1,5 +1,3 @@
-# Function notes
-
 ### Custom properties of Express objects
 [https://expressjs.com/en/4x/api.html](https://expressjs.com/en/4x/api.html)
 * **req**: Request and request-related custom methods.
