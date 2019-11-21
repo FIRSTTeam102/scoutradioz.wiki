@@ -23,7 +23,8 @@ Welcome to the Wiki, a place for comprehensive documentation on the Team 102 Sco
     * [[Configure|Dev Configure]]
     * [[General workflow|Dev Workflow]]
   * **App breakdown**
-    * [[Server notes|Code Server]]
+    * [[Function notes]]
+    * [[Data structures]]
     * [[Routes|Code Routes]]
     * [[Views|Code Views]]
     * [[Styles|Code Styles]]
