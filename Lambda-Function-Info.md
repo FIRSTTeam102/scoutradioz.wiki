@@ -11,5 +11,6 @@
   * **authenticate**: Custom method to check if a user is authenticated to access a page.
     * parameter accessLevel (int): Access level of page. (See .env for the values of accessLevel)
   * **shortagent**: Object containing ip, device, os, and browser of the request useragent.
+  * **requestTime**: System time of the start of the current request. Used for logging/performance tracking.
 * **res**: Response and response-related custom methods.
 * **Lambda information**
