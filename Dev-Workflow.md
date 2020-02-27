@@ -31,7 +31,7 @@
 1. Stop `mongod` if it's running
 1. Delete the contents of C:\data\db.
 1. Open downloads folder; **Shift + Right click** and **Open PowerShell window here**
-1. Enter `mongodump --host team102.org:27017 --username {obfuscate} --password {obfuscate} --authenticationDatabase admin --db local`
+1. Enter `mongodump --host {path to Atlas DB} --username {obfuscate} --password {obfuscate} --authenticationDatabase admin --db local`
 1. Enter `mongorestore --host localhost`
 1. Close cmd or PowerShell
 1. Restart `mongod`
