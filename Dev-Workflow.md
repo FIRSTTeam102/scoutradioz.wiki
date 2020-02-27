@@ -21,7 +21,7 @@
    1. Enter `mongod` and keep the database running
    1. If you get an error: Check C:\data\db. If it does not exist, create it.
 1. To run Node.JS server
-   1. Open C:\users\Team102\workspace\ScoringApp-2018 (Should be pinned to Quick Access)
+   1. Open C:\users\Team102\workspace\ScoringApp-Serverless\primary (Should be pinned to Quick Access)
    1. **Shift + Right click** and **Open PowerShell window here**
    1. Enter  npm install if there are any new packages to install
    1. Enter nodemon start
