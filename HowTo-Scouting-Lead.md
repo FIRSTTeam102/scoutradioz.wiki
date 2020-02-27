@@ -15,23 +15,23 @@ Some assignments may be blank due to resource constraints; if so, find someone t
 
 ### As matches are completed
 [The Blue Alliance](https://www.thebluealliance.com/) pushes updates out as results come in, which are received and consumed by Scoutradioz. When the TBA data has been received, scores will appear for that match.
-  - You can see a running log of the push events at the [FRC Ticker](http://tba-notification-firehose.appspot.com/)
+> You can see a running log of the push events at the [FRC Ticker](http://tba-notification-firehose.appspot.com/)
 
 Once scores are in the system, that match is now flagged as completed/finished.
 
 ### To update the match scouting schedule after each break (when using the 'every 5...' process)
-1. Go to [Admin Index](https://scouting.team102.org/admin)
+1. Go to [Team Management](https://scoutradioz.com/manage)
 1. Go into “Scouting Pairs”
 1. **Adjust checkmarks** under 'Team@Match Allocation 2.0'
 1. **Click (Re)Allocate teams@matches to ASSIGNED + CHECKED**
 
 ### To replace a scout in the schedule with a different person
-1. Go to [Admin Index](https://scouting.team102.org/admin)
-1. Go to [Swap out/in match scouts](https://scouting.team102.org/admin/scoutingpairs/swapmembers)
+1. Go to [Team Management](https://scoutradioz.com/manage)
+1. Go to [Swap out/in match scouts](https://scoutradioz.com/manage/scoutingpairs/swapmembers)
 1. Choose who to swap OUT and who to swap IN; click Submit
 
 ### To audit how well people have been doing with match scouting
-Go to the [Admin Index](https://scouting.team102.org/admin); go into [Scouting audit](https://scouting.team102.org/admin/audit)
+Go to [Team Management](https://scoutradioz.com/manage); go into [Scouting audit](https://scoutradioz.com/manage/scoutingaudit)
 
 For each assigned scouter, will show a ‘Y’ if they did the scouting, a ‘C’ if it was done but someone else covered it for them, or an ‘N’ if it wasn’t done at all.
 
