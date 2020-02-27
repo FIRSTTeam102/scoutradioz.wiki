@@ -32,5 +32,5 @@ Usually you'll be assigned matches in blocks of 5, or blocks of 3, etc. Dependin
 
 Sometimes folks want to help out and/or need to cover for teammates.
 
-   * Go to the [Pit Scouting page](https://scouting.team102.org/dashboard/pits) to see **all** pit assignment(s)
-   * Go to the [Match Scouting page](https://scouting.team102.org/dashboard/matches) to see **all** match scoring assignment(s)
+   * Go to the [Pit Scouting page](https://scoutradioz.com/dashboard/pits) to see **all** pit assignment(s)
+   * Go to the [Match Scouting page](https://scoutradioz.com/dashboard/matches) to see **all** match scoring assignment(s)
