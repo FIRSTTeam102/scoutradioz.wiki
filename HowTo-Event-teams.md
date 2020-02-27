@@ -3,6 +3,15 @@
 First, go to [Scoutradioz](https://scoutradioz.com) and choose the team/organization whose data you want to consume.
   * If there are multiple teams at the same event, you can switch teams/organizations by going to the "hamburger" menu in the upper-left and selecting the bottom option (the current org/team name)
 
+## Comparing alliances in an upcoming match
+
+  * From the home page, click on [Upcoming Matches All Teams](https://scoutradioz.com/reports/upcoming)
+    * You can also filter to a specific team and then click "Upcoming Matches: Team NNN"
+  * In the upcoming matches view, click on the 'Compare alliances' link to see comparative data for the teams in each alliance
+  * **To see a breakdown of strengths and capabilities for individual robots, click on "Stats for BOTH alliances"**
+
+Note: You can also get the pit scouting info, individual metrics, past matches, etc. for individual teams by clicking on the team number in a match alliance in "Upcoming matches".
+
 ## Specific team stats
 
 Select a team and click [Stats](https://scoutradioz.com/reports/teamintel)
