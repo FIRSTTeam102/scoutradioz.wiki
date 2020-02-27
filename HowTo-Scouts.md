@@ -1,11 +1,12 @@
 # For scouters with logins ONLY:
 
-Go to the [Scouter login page](https://scouting.team102.org/login/scouter?alert=Sign%20in%20here!
-) and login with your username and password.
+1. Go to the [Scoutradioz](https://scoutradioz.com/)
+1. Choose your team/organization
+1. Click on [Log In](https://scoutradioz.com/user/login) and sign in with your team/org password, then select your name & sign in
 
 If you've been assigned teams to pit scout, you'll see a "dashboard" with your Pit Scouting assignments (and scroll down for your upcoming Match Scouting assignments).
 
-_**Note:** If you are not in the Pit Scouting assignments (you're a team member who was added in later; or a parent helping out; etc.), you'll see an "Unassigned" page. Click into [One-off Match Scouting](https://scouting.team102.org/dashboard/matches) and note where your name is on the schedule of teams and matches._
+_**Note:** If you are not in the Pit Scouting assignments (you're a team member who was added in later; or a parent helping out; etc.), you'll see an "Unassigned" page. Click into [One-off Match Scouting](https://scoutradioz.com/dashboard/matches) and note where your name is on the schedule of teams and matches._
 
 ## Pit scouting dashboard
 
