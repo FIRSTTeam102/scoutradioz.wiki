@@ -5,7 +5,7 @@ Welcome to the Wiki, a place for comprehensive documentation on the Team 102 Sco
 ## **Docs**
 
   * **How to use the Scoring App**
-    * [[Useful pages for teams and spectators at an event|HowTo Event teams]]
+    * [[Useful pages for drive teams and spectators at an event|HowTo Event teams]]
     * [[Instructions for scouts|HowTo Scouts]]
     * [[Scouting Lead runbook|HowTo Scouting Lead]]
     * [[Team Management tasks|HowTo Team Management]]
