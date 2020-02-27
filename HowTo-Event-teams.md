@@ -1,8 +1,10 @@
 # Useful Pages For Teams
 
+Go to [Scoutradioz](https://scoutradioz.com) and choose the team/organization whose data you want to consume.
+
 ## Specific team stats
 
-Select a team and click [Stats](https://scouting.team102.org/)
+Select a team and click [Stats](https://scoutradioz.com/reports/teamintel)
 
 Buttons:
   * Show [[upcoming matches|Upcoming Matches]] for this team
@@ -16,11 +18,11 @@ Click on twisties to open sections:
 
 ## Event statistics
 
-Click [Statistics](https://scouting.team102.org/reports/allteammetrics) on the home page for a sortable heat map grid of every metric for every team (can show Averages per team or Maximum attained per team)
+Click [Statistics](https://scoutradioz.com/reports/allteammetrics) on the home page for a sortable heat map grid of every metric for every team (can show Averages per team or Maximum attained per team)
 
 ## Current rankings
 
-Click [Current Rankings](https://scouting.team102.org/reports/rankings) on the home page to see the current event rankings by team
+Click [Current Rankings](https://scoutradioz.com/reports/rankings) on the home page to see the current event rankings by team
 
 ## Scoring data export
 
