@@ -1,4 +1,4 @@
-Welcome to the Wiki, a place for comprehensive documentation on the "Scoutradioz" scouting platform developed and maintained by FRC Team 102. If you find information out of date, please contact the team.
+Welcome to the Wiki, a place for comprehensive documentation on the ["Scoutradioz" scouting platform](https://scoutradioz.com) developed and maintained by FRC Team 102. If you find information out of date, please contact the team.
 
   * [[Developer home page|HomeDev]]
 
