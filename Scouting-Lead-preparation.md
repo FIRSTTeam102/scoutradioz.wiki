@@ -1,10 +1,7 @@
 # Before event day
 ## Preparation
-1. Log in via [Admin Login](https://scouting.team102.org/login/admin), you should be in the [Admin Index](https://scouting.team102.org/admin)
-1. Go into [Load/Update events](https://scouting.team102.org/admin/data/events)
-   1. Note the ‘event key’ for the event - e.g., 2018njbri
-   1. **Click Teams** to load in team data for this event; go back to [Admin Index](https://scouting.team102.org/admin)
-1. Type in the ‘event key’ and click “Set current eventId”
+1. Log in and go to [Team Management](https://scoutradioz.com/manage)
+1. Type in the ‘event key’ for the upcoming event and click “Set current eventId” (you can get event keys from [The Blue Alliance]()
    1. The ‘Current Event’ label should switch to the new ID
 1. Go into [See matches for the current event](https://scouting.team102.org/admin/current/matches)
 1. Click **Update All Matches**
