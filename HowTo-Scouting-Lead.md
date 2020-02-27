@@ -6,18 +6,16 @@ Before the event starts (and first thing on event day), follow the steps in the 
 # During the event
 
 ### To see how pit scouting is going
-Go into the [Pit Scouting](https://scouting.team102.org/dashboard/pits) option in the top nav bar to track which teams have been scouted (greyed out) and which teams still need to be scouted (still orange)
+Go into the [Pit Scouting](https://scoutradioz.com/dashboard/pits) option in the nav menu to track which teams have been scouted (greyed out) and which teams still need to be scouted (buttons are in color)
 
 ### To see who is supposed to match scout upcoming matches
-Go into the [Match Scouting](https://scouting.team102.org/dashboard/matches) option in the top nav bar to see the assignments for the next 10 matches.
+Go into the [Match Scouting](https://scoutradioz.com/dashboard/matches) option in the nav menu to see the assignments for the next 10 matches.
 
 Some assignments may be blank due to resource constraints; if so, find someone to do a ‘one-off’ match scouting for that match.
 
 ### As matches are completed
-1. Watch [The Blue Alliance](https://www.thebluealliance.com/) website (or app) for the match data to appear online
-1. Go to the [Admin Index](https://scouting.team102.org/admin); go into [See matches for the current event](https://scouting.team102.org/admin/current/matches)
-1. **Click the Update button** for the just-completed-and-updated match
-1. When TBA data is available, scores will appear for that match. (If no scores appear yet, wait a short amount of time and then try to pull again)
+[The Blue Alliance](https://www.thebluealliance.com/) pushes updates out as results come in, which are received and consumed by Scoutradioz. When the TBA data has been received, scores will appear for that match.
+  - You can see a running log of the push events at the [FRC Ticker](http://tba-notification-firehose.appspot.com/)
 
 Once scores are in the system, that match is now flagged as completed/finished.
 
