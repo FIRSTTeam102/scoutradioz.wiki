@@ -1,6 +1,7 @@
 # Useful Pages For Teams
 
-Go to [Scoutradioz](https://scoutradioz.com) and choose the team/organization whose data you want to consume.
+First, go to [Scoutradioz](https://scoutradioz.com) and choose the team/organization whose data you want to consume.
+  * If there are multiple teams at the same event, you can switch teams/organizations by going to the "hamburger" menu in the upper-left and selecting the bottom option (the current org/team name)
 
 ## Specific team stats
 
