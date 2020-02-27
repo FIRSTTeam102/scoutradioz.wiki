@@ -1,6 +1,6 @@
 # For scouters with logins ONLY:
 
-1. Go to the [Scoutradioz](https://scoutradioz.com/)
+1. Go to the [Scoutradioz](https://scoutradioz.com/) website
 1. Choose your team/organization
 1. Click on [Log In](https://scoutradioz.com/user/login) and sign in with your team/org password, then select your name & sign in
 
