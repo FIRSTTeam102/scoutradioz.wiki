@@ -1,81 +1,29 @@
+# Prep for Hatboro scouting practice run
+- [X] Define 2020 match scouting form
+- [X] Define 2020 pit scouting form
+- [ ] Perform dry runs of scouting functionality
+- [ ] Help scouting lead prep for Saturday's practice session
+
 # General ToDo
-- [ ] Remove temporary hackiness - 'data1' references in \routes\reports.js and \views\reports\teamintel.pug (no longer need historical views) the color) to demonstrate clickability
-- [ ] Manual match schedule / scores - [[see details|Notes Manual match schedule scores]]
-- [ ] Update pit scouting data in place (with prior values visible)
-- [ ] Improve data displays (D3.js?)
-- [ ] Alliance selection process
+- [X] Add year to competition banner on pages
+- [ ] Adjust “compare alliances” links to point to per-robot alliance metrics?
+- [ ] Change alliancestats to start with avg?
+- [ ] Team-intel - default ‘Previous matches’ to open?
+- [ ] Fix https://scoutradioz.com/reports/matchintel?key=2020isde1_f1m2 so Attributes are sorted?
+- [ ] Add the ability to set “standard” column filtering - i.e., if no cookie is set, use team default set
 
-# Data
-- [ ] Change data retrieval to push rather than polling
-- [ ] Make it easier to click button to update latest match data from TBA
-- [ ] Generate pseudorankings for early on when there are no matches & no rankings from TBA (so team pick list works)
-- [ ] User creation: Make it so that creating a support/exec user doesn’t destroy the server lol???
-- [ ] Alliance selection process
-   - [ ] Keep track of who is cap in each slot
-   - [ ] Keep track of who is available
-   - [ ] Keep track of who said no, can't be picked
-- [ ] Analyses: In playoffs, relevance of AQ & FB to winning?
-- [ ] In match scouting data, relevance of auto-scale to winning?
-- [ ] Use OPR data to make match predictions?
-- [ ] Ability to swap out/in pit scouts
+# Set up the "Demo" org
+- [X] Copy the photos into org_key dir, update code to leverage org_key dirs
+- [X] Fix pages which are over-wide on desktop
+- [ ] Implement/update persona-based dashboards
+   - [ ] Refine home/spectator
+   - [ ] Refine scouting
+   - [ ] Implement drive team
+- [ ] Clone data & metadata into “demo” org so the demo is set for '2019paca'
 
-# User interface
-- [ ] Free-text options for pit scouting
-   - [ ] Admin page to approve each free text input
-- [ ] Add a “completed matches” page for list of all team stats from each match
-- [ ] Allow multiple teams to login (jordan’s idea notes: https://i.imgur.com/d74gvhE.png notes: https://i.imgur.com/dFHXxJr.png )
-- [ ] Create color palettes for each year
-   - [ ] Add alliance color to match scouting page
-   - [ ] Style Per-Team Stats page to be more legible (Sub-categories of auto, teleop, end)
-- [ ] Update styling responsiveness so pages look OK on desktop as well as mobile
-- [ ] Help info for pages
-- [ ] Add team nicknames to other screens
-   - [ ] Match scouting list
-   - [ ] Match scouting page
-   - [ ] Pit scouting page
-   - [ ] Dashboard
-- [ ] Align info readouts along vertical axis?
-```javascript
-    when "textblock"
-    	div(class="w3-row")
-    		div(class="w3-col w3-right-align w3-cell-middle" style="width:48%")
-    			h4(class="gear-text-white") #{element.label}
-    		div(class="w3-col" style="width:4%")
-    			| &nbsp;
-    		div(class="w3-col w3-left-align w3-cell-middle" style="width:48%")
-    			h4(class="gear-text-white") <b>#{data[element.id]}</b>
-```
-
-# Admin interface
-Admin options:
-- [ ] See a scout’s upcoming assignments
-- [ ] Be able to periodically rotate match scouting assignments (?)
-- [ ] Audit match submissions - logs first, DB second, tabular view in UI eventually
-- [ ] Help for scouters
-- [ ] Adjust TBA match data ingestion to write numeric
-- [ ] Enable TBA pushing data rather than manual on-demand pull
-
-# Feedback
-* “What did you change?” option for pit scouting
-* TBA - Statuses data
-* Past matches & upcoming matches for each team should be in the same place
-* Colors of buttons are not clear
-* (Idea) Let users view data from previous years; save color palettes and logo from old years for viewability
-
----
-
-# Temporary notes
-* db.scoutingdata.updateMany( {event_key: "2018mrcmp"}, { $rename: { "data": "data1" } } )
-
----
-
-# Done (or not being done)
-- [x] When the pit scouting data is being changed, repopulate the inputs/drop-down menus with old data
-   - [x] Change scouting.js get pit to get the event key and then the pit data_
-   - [x] Send the pit data to the view
-   - [x] Update view to pre-populate the fields with the pit data
-- [x] Change link text(s) to [buttons] (or at least a link that looks like one e.g. add an underline or change
-- [x] Upload photos of robots during pit scouting (look this up) > may need Express Generator or Formidable
-   * [[ToDo Image uploads]]
-   * [[https://www.w3schools.com]] ➞ uses Formidable
-   * [[https://scotch.io/tutorials]] ➞ uses Express
+# Prep the system to add in “pre-alpha testing” teams
+- [ ] Clean up "manage" pages
+- [ ] Adjust pit scouting for match only scouts
+- [ ] Document steps/reqs to set up a pre-alpha team
+   - [ ] Import users from csv?
+   - [ ] Import form from csv?
