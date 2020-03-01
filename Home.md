@@ -2,9 +2,9 @@
 
 Welcome to the Wiki, a place for comprehensive documentation on the ["Scoutradioz" scouting-as-a-service platform](https://scoutradioz.com) developed and maintained by FRC Team 102. If you find information out of date, please contact the team.
 
-_Click for [a narrative introduction to the application and how it works](https://docs.google.com/document/d/1LKbmF83YbpkXPSjIl8pGu3rsM15A88S_QTmVss1mxLk/edit#)!_
+## **Introduction**
 
-  * [[Developer home page|HomeDev]]
+_Click for [a narrative introduction to the application and how it works](https://docs.google.com/document/d/1LKbmF83YbpkXPSjIl8pGu3rsM15A88S_QTmVss1mxLk/edit#)!_
 
 ## **Docs**
 
@@ -13,3 +13,4 @@ _Click for [a narrative introduction to the application and how it works](https:
     * [[Instructions for scouts|HowTo Scouts]]
     * [[Scouting Lead runbook|HowTo Scouting Lead]]
     * [[Team Management tasks|HowTo Team Management]]
+  * [[Developer home page|HomeDev]]
