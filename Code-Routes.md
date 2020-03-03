@@ -33,4 +33,53 @@ Note that `(req, res) => {}` is arrow notation for `function (req, res) {}`. Arr
 ### Rendering a page
 Rendering a page is easy! See [[Code Views]] for notes on building views. Let's assume `./views/user/login.pug` has already been made, and has a form that submits a POST request to '/user/login'.
 
-The method to render a view is `res.render.` The first parameter is the relative path to our view (in relation to the ROOT directory of `app.js`), and the second parameter is an object which contains variables that can be passed to our view. Our views all take a `title`, which sets the title of the page.
+The method to render a view is `res.render.` The first parameter is the relative path to our view (with respect to the ./views directory), and the second parameter is an object which contains variables that can be passed to our view. Our views all take a `title`, which sets the title of the page.
+```js
+const router = require('express').Router();
+
+router.get('/login', (req, res) => {
+  res.render('./user/login', {
+    title: "Log In"
+  });
+});
+
+module.exports = router;
+```
+
+### Accessing the database
+We wrote a wrapper module called `scoutradioz-utilities`, which handles database connections for us. See [[Scoutradioz-Utilities]] for more details. To use it, we need to change our handler function to an `async` function. To access GET query parameters (/path/to/url?foo=bar), we use `req.query` (e.g. `req.query.foo`). To access POST body parameters, we use `req.body` (e.g. `req.body.foo`).
+
+Please note that this is **not** a complete programming tutorial. There will be not be any error handling in these code snippets, in order to reduce the size of the sample code.
+```js
+const router = require('express').Router();
+const utilities = require('@firstteam102/scoutradioz-utilities');
+const bcrypt = require('bcryptjs');
+
+router.get('/login', async (req, res) => {
+  //Access the database and find all users whose org_key matches the org_key inside our GET request
+  // (e.g. /users/login?org_key=frc102)
+  const users = await utilities.find('users', {org_key: req.query.org_key});
+
+  res.render('./user/login', {
+    title: "Log In",
+    users: users,
+  });
+});
+
+router.post('/login', async (req, res) => {
+  //Find the user that matches the selected user's ID
+  const user = await utilities.findOne('users', {_id: req.body.userId});
+  //Compare password to hash stored in database
+  var comparison = await bcrypt.compare(req.body.password, user.password);
+  //If password check passed, then log in user.
+  if (comparison == true) {
+    req.logIn(user);
+  } 
+  //If password check failed, then throw an error.
+  else {
+    throw Error("Password check failed! Oh no!!");
+  }
+}
+
+module.exports = router;
+```
