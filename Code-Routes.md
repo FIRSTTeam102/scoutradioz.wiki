@@ -81,7 +81,7 @@ router.post('/login', async (req, res) => {
   else {
     throw Error("Password check failed! Oh no!!");
   }
-}
+});
 
 module.exports = router;
 ```
@@ -95,4 +95,41 @@ But unfortunately, here, you will find that we run into a problem. Express handl
     at ......
 (node:5916) UnhandledPromiseRejectionWarning: Unhandled promise rejection. This error originated either by throwing inside of an async function without a catch block, or by rejecting a promise which was not handled with .catch(). (rejection id: 1)
 (node:5916) [DEP0018] DeprecationWarning: Unhandled promise rejections are deprecated. In the future, promise rejections that are not handled will terminate the Node.js process with a non-zero exit code. 
+```
+Express cannot handle promise rejections by itself. So in order for a promise rejection to be properly handled, and for our route to properly `throw` an `Error` that Express can handle, we need to put our method into a wrapper. Thankfully, [the package Express Async Handler](https://www.npmjs.com/package/express-async-handler) works for this. In order to keep our code from being too verbose, let's call it `wrap` when we `require` it.
+```js
+const router = require('express').Router();
+const utilities = require('@firstteam102/scoutradioz-utilities');
+const bcrypt = require('bcryptjs');
+const wrap = require('express-async-handler');
+
+router.get('/login', wrap(async (req, res) => {
+  //Access the database and find all users whose org_key matches the org_key inside our GET request
+  // (e.g. /users/login?org_key=frc102)
+  const users = await utilities.find('users', {org_key: req.query.org_key});
+
+  res.render('./user/login', {
+    title: "Log In",
+    users: users,
+  });
+}));
+
+router.post('/login', wrap(async (req, res) => {
+  //Find the user that matches the selected user's ID
+  const user = await utilities.findOne('users', {_id: req.body.userId});
+
+  //Compare password to hash stored in database
+  var comparison = await bcrypt.compare(req.body.password, user.password);
+
+  //If password check passed, then log in user.
+  if (comparison == true) {
+    req.logIn(user);
+  } 
+  //If password check failed, then throw an error.
+  else {
+    throw Error("Password check failed! Oh no!!");
+  }
+}));
+
+module.exports = router;
 ```
