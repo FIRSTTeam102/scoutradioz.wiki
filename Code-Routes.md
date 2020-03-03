@@ -69,8 +69,10 @@ router.get('/login', async (req, res) => {
 router.post('/login', async (req, res) => {
   //Find the user that matches the selected user's ID
   const user = await utilities.findOne('users', {_id: req.body.userId});
+
   //Compare password to hash stored in database
   var comparison = await bcrypt.compare(req.body.password, user.password);
+
   //If password check passed, then log in user.
   if (comparison == true) {
     req.logIn(user);
@@ -82,4 +84,15 @@ router.post('/login', async (req, res) => {
 }
 
 module.exports = router;
+```
+
+### Error Handling
+But unfortunately, here, you will find that we run into a problem. Express handles errors in _normal_ functions just fine. But since async functions always return a Promise, you'll find that when we throw an error, you get a message like this:
+```
+(node:5916) UnhandledPromiseRejectionWarning: ReferenceError: foo is not defined
+    at router.get (C:\ScoringApp-Serverless\primary\routes\index.js:162:14)
+    at Layer.handle [as handle_request] (C:\ScoringApp-Serverless\primary\node_modules\express\lib\router\layer.js:95:5)
+    at ......
+(node:5916) UnhandledPromiseRejectionWarning: Unhandled promise rejection. This error originated either by throwing inside of an async function without a catch block, or by rejecting a promise which was not handled with .catch(). (rejection id: 1)
+(node:5916) [DEP0018] DeprecationWarning: Unhandled promise rejections are deprecated. In the future, promise rejections that are not handled will terminate the Node.js process with a non-zero exit code. 
 ```
