@@ -1,6 +1,6 @@
 ![Scoutradioz logo](https://scoutradioz.s3.amazonaws.com/app/images/brand-logos/scoutradioz-black-lg.png)
 
-Welcome to the Wiki, a place for comprehensive documentation on the ["Scoutradioz" scouting-as-a-service platform](https://scoutradioz.com) developed and maintained by FRC Team 102. If you find information out of date, please contact the team.
+Welcome to the Wiki, a place for comprehensive documentation on the ["Scoutradioz" scouting-as-a-service platform](https://scoutradioz.com) developed and maintained by [FRC Team 102 "The Gearheads"](https://team102.org/). If you find information out of date, please contact the team.
 
 ## **Introduction**
 
@@ -11,6 +11,6 @@ _Click for [a narrative introduction to the application and how it works](https:
   * **How to use the Scoring App**
     * [[Useful pages for drive teams and spectators at an event|HowTo Event teams]]
     * [[Instructions for scouts|HowTo Scouts]]
-    * [[Scouting Lead runbook|HowTo Scouting Lead]]
+    * [[Scouting Lead process instructions|HowTo Scouting Lead]]
     * [[Team Management tasks|HowTo Team Management]]
   * [[Developer home page|HomeDev]]
