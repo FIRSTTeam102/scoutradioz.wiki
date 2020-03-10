@@ -8,7 +8,7 @@ _Click for [a narrative introduction to the application and how it works](https:
 
 ## **Interested in trying out the platform?**
 
-If your team or organization would like to apply to be partners in the pre-beta, [please fill out this form] (http://bit.ly/SR_request_eap) thanks!
+If your team or organization would like to apply to be partners in the pre-beta, [please fill out this form](http://bit.ly/SR_request_eap) thanks!
 
 ## **Docs**
 
