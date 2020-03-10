@@ -6,6 +6,10 @@ Welcome to the Wiki, a place for comprehensive documentation on the ["Scoutradio
 
 _Click for [a narrative introduction to the application and how it works](https://docs.google.com/document/d/1LKbmF83YbpkXPSjIl8pGu3rsM15A88S_QTmVss1mxLk/edit#)!_
 
+## **Interested in being an Early Access Partner?**
+
+If your team or organization would like to apply to be partners in the pre-beta, [please fill out this form] (http://bit.ly/SR_request_eap) thanks!
+
 ## **Docs**
 
   * **How to use the Scoring App**
