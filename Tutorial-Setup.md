@@ -118,9 +118,8 @@ C:\node>express nodetest1
 
 ### Step 4 – Edit Dependencies
 
-OK, now we have some basic structure in there, but we're not quite done. You'll note that the express-generator routine created a file called package.json in your `nodetest1` _(or whatever you named it)_ directory. Open this up in a text editor and it'll look like this:
+OK, now we have some basic structure in there, but we're not quite done. You'll note that the express-generator routine created a file called **package.json** in your `nodetest1` _(or whatever you named it)_ directory. Open this up in a text editor and it'll look like this:
 
-**package.json**
 ```json
 {
   "name": "nodetest1",
