@@ -30,10 +30,10 @@ This is really easy. Hit the Node.js website _(see above)_ and click the big gre
 
 ### Step 2 - Set up a project directory and install Express Generator
 
-Find someplace on your device to store your projects. Chris used **C:\Node** in his original tutorial, but it can in any filesystem which you can write to (although, it's better if it's local and _not_ a remote filesystem).
+Find (or make) a folder someplace on your device in which to store your many Node projects. Chris used **C:\Node** in his original tutorial, but it can in any filesystem which you can write to (although, it's better if it's local and _not_ a remote filesystem).
 
 * Open a command prompt
-* Locate (or create) the directory in which you wish to keep your test apps (for the purposes of this tutorial, _C:\node_)
+* Locate (or create) the directory in which you wish to keep your Node apps (for the purposes of this tutorial, _C:\node_)
 * cd to that directory
 
 Once we have Node running, we need the rest of the stuff we're going to actually use to create a working website. To do that we're going to install **Express**, which is a framework that takes Node from a barebones application and turns it into something that behaves more like the web servers we're all used to working with (and actually quite a bit more than that). We need to start with **Express-Generator**, which is actually different than Express itself ... it's a scaffolding app that creates a skeleton for express-driven sites.
@@ -78,5 +78,64 @@ body
 
 (that second piece of code would nest the UL inside of the H1 ... which you obviously don't want).
 
-Anyway, still in `c:\node` or wherever you're storing your node apps, type this:
+Anyway, still in `c:\node` or wherever you're storing your node apps, type this _(change nodetest1 to a different project name if you want)_:
 
+```
+express nodetest1
+```
+
+Hit enter and watch it go. You'll see something like this:
+
+```
+C:\node>express nodetest1
+   create : nodetest1\
+   create : nodetest1\public\
+   create : nodetest1\public\javascripts\
+   create : nodetest1\public\images\
+   create : nodetest1\public\stylesheets\
+   create : nodetest1\public\stylesheets\style.css
+   create : nodetest1\routes\
+   create : nodetest1\routes\index.js
+   create : nodetest1\routes\users.js
+   create : nodetest1\views\
+   create : nodetest1\views\error.jade
+   create : nodetest1\views\index.jade
+   create : nodetest1\views\layout.jade
+   create : nodetest1\app.js
+   create : nodetest1\package.json
+   create : nodetest1\bin\
+   create : nodetest1\bin\www
+
+   change directory:
+     > cd nodetest1
+
+   install dependencies:
+     > npm install
+
+   run the app:
+     > SET DEBUG=nodetest1:* & npm start
+```
+
+### Step 4 – Edit Dependencies
+
+OK, now we have some basic structure in there, but we're not quite done. You'll note that the express-generator routine created a file called package.json in your `nodetest1` _(or whatever you named it)_ directory. Open this up in a text editor and it'll look like this:
+
+**package.json**
+```json
+{
+  "name": "nodetest1",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node ./bin/www"
+  },
+  "dependencies": {
+    "cookie-parser": "~1.4.3",
+    "debug": "~2.6.9",
+    "express": "~4.16.0",
+    "http-errors": "~1.6.2",
+    "jade": "~1.11.0",
+    "morgan": "~1.9.0"
+  }
+}
+```
