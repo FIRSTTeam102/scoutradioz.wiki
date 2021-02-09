@@ -33,8 +33,50 @@ This is really easy. Hit the Node.js website _(see above)_ and click the big gre
 Find someplace on your device to store your projects. Chris used **C:\Node** in his original tutorial, but it can in any filesystem which you can write to (although, it's better if it's local and _not_ a remote filesystem).
 
 * Open a command prompt
-* cd to the directory in which you wish to keep your test apps (for the purposes of this tutorial, _C:\node_)
+* Locate (or create) the directory in which you wish to keep your test apps (for the purposes of this tutorial, _C:\node_)
+* cd to that directory
 
-Once we have Node running, we need the rest of the stuff we're going to actually use to create a working website. To do that we're going to install Express, which is a framework that takes Node from a barebones application and turns it into something that behaves more like the web servers we're all used to working with (and actually quite a bit more than that). We need to start with Express-Generator, which is actually different than Express itself ... it's a scaffolding app that creates a skeleton for express-driven sites. In your command prompt, type the following:
+Once we have Node running, we need the rest of the stuff we're going to actually use to create a working website. To do that we're going to install **Express**, which is a framework that takes Node from a barebones application and turns it into something that behaves more like the web servers we're all used to working with (and actually quite a bit more than that). We need to start with **Express-Generator**, which is actually different than Express itself ... it's a scaffolding app that creates a skeleton for express-driven sites.
 
-`C:\node>npm install -g express-generator`
+In your command prompt (e.g., at `C:\node>`), type the following:
+
+```
+npm install -g express-generator
+```
+
+The generator should auto-install, and since it (like all packages installed with -g) lives in your master NPM installation directory, it should already be available in your system path.
+
+While we're here, also install **nodemon**:
+
+```
+npm install -g nodemon
+```
+
+Now, let's use our generator to create the scaffolding for a website.
+
+### Step 3 – Create an Express Project
+
+We're going to use Express and Pug, but not the Stylus CSS preprocessor (which people often use in this stack). We're just going to use straight CSS for right now. We have to use Pug or another templating engine to gain access to our Node/Express-based data. Pug's not hard to learn if you already know HTML, just remember that you really have to pay attention to indentation or things will go badly wrong.
+
+A quick note on indentation: everything is this tutorial has been normalized to 2-space indents. If you want to use four spaces, or actual tabs, that's just fine by me. But, again, YOUR INDENTATION MUST BE CONSISTENT or Pug will throw errors. Not just "all tabs" or "all spaces" but you must be very, very careful to make sure that everything is indented the exact right amount. For example, in Pug, the following:
+
+```
+body
+  h1
+  ul
+    li
+```
+
+... is VERY different from:
+
+```
+body
+  h1
+    ul
+      li
+```
+
+(that second piece of code would nest the UL inside of the H1 ... which you obviously don't want).
+
+Anyway, still in `c:\node` or wherever you're storing your node apps, type this:
+
