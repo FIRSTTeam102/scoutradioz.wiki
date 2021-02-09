@@ -4,6 +4,7 @@ This is the homepage for developers and/or folks interested in the internals of 
 
 ## **Docs**
 
+  * **[[LEMoN Tutorial]]**
   * **[[Wiki Style Guide]]**
     * [[Wiki formatting test page]]
   * **Setting up for development**
