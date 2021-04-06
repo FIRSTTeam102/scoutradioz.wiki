@@ -19,7 +19,7 @@ mongod
 
 You'll see the Mongo server start up. This is going to take a while if it's the first time, because it has to do some preallocating of space and a few other housekeeping tasks. Once it says "[initandlisten] waiting for connections on port 27017", you're good. There's nothing more to do here; the server is running. Now you need to **go back to your original command prompt** and type:
 
-**C:\node\nodetest1\**
+**C:\node\nodetest1**
 ```sh
 mongo
 ```
@@ -315,7 +315,7 @@ This is saying that we're going to pull in the set of documents we just called u
 
 We're all set. Save that file, and let's restart our node server. Remember how to do that? Go to your command prompt, head for C:\node\nodetest1\ and ctrl-c to kill your server if it's still running from way back before. Then type:
 
-**C:\node\nodetest1\ **
+**C:\node\nodetest1**
 ```sh
 C:\node\nodetest1>npm start
 ```
