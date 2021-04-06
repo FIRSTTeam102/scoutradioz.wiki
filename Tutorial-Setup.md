@@ -20,6 +20,29 @@ Software to download & install (if you don't already have them):
 * MongoDB Community Server: https://www.mongodb.com/try/download/community 
 * NodeJS: https://nodejs.org/en/ _(Download LTS version)_
 
+### Part 0a: Make sure scripts can run on the system
+Recently, on Windows 10 machines, the default security policy is such that scripts are not allowed to execute. If this is the case on your computer, you will need to change that policy. Not to worry, it is simple.
+
+First, to check what your current security policy is, open PowerShell and enter the following command:
+```powershell
+Get-ExecutionPolicy -list
+```
+If it returns something like the following, where the only defined policy is Restricted, you will need to change the policy to allow remote signed scripts.
+```sh
+        Scope ExecutionPolicy
+        ----- ---------------
+MachinePolicy       Undefined
+   UserPolicy       Undefined
+      Process       Undefined
+  CurrentUser       Undefined
+ LocalMachine      Restricted
+```
+To do so, in PowerShell, enter the following, then press Y when prompted:
+```powershell
+Set-ExecutionPolicy RemoteSigned -Scope CurrentUser
+```
+You _may_ need to do this as administrator if it gives you an error. After it is successfully changed, scripts will be able to run on your system.
+
 ## Part I – 15 minutes of installing
 
 If you're really starting from scratch, then getting everything up and running takes a little bit of time. None of it is difficult. Chris ran Windows 10 on his main machine, so it'll be slightly different for those on a Mac or Ubuntu or other *nix system, but it's principally the same thing in all cases.
@@ -40,7 +63,7 @@ Once we have Node running, we need the rest of the stuff we're going to actually
 
 In your command prompt (e.g., at `C:\node>`), type the following:
 
-```
+```sh
 npm install -g express-generator
 ```
 
@@ -48,7 +71,7 @@ The generator should auto-install, and since it (like all packages installed wit
 
 While we're here, also install **nodemon**:
 
-```
+```sh
 npm install -g nodemon
 ```
 
@@ -83,6 +106,7 @@ Anyway, still in `c:\node` or wherever you're storing your node apps, type this 
 ```sh
 express nodetest1
 ```
+**Note:** If you get an error saying that running scripts is disabled on your system, check part 0a above.
 
 Hit enter and watch it go. You'll see something like this:
 
