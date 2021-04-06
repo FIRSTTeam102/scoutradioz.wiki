@@ -267,11 +267,13 @@ router.get('/userlist', function(req, res) {
 });
 ```
 
-The above is the basic super-bare-bones method of creating a _callback_ to respond to a process which the system might have to wait for. _(TODO Give them the run-down on callback hell and async/await)_
+OK ... that's getting fairly complicated. All it's really doing, though, is extracting the "db" object we passed to our http request, and then using that db connection to fill our `users` variable with database documents, ie: user data. Then we do a page render just like the other two `GET`s in this route file.
 
-Scoutradioz uses a custom package called "scoutradioz-utilities" to simplify database access.
+Basically, we tell our app which collection we want to use (`users`) and do a find, then return the results as the variable `users`. Once we have those documents, we then do a render of `userlist` (which will need a corresponding Pug template), giving it the `userlist` variable to work with, and passing our database documents to that variable.
 
-Add this line to the **top** of the page:
+**NOTE**: The above is the basic super-bare-bones method of creating a _callback_ to respond to a process which the system might have to wait for. _(TODO Give them the run-down on callback hell and async/await)_
+
+Scoutradioz uses a custom package called **scoutradioz-utilities** to simplify database access. Add this line to the **top** of the page:
 
 **C:\node\nodetest1\routes\index.js**
 ```js
@@ -294,6 +296,32 @@ router.get('/userlist2', async function(req, res) {
 });
 ```
 
+Next let's set up our Pug template. Navigate to C:\node\nodetest1\views\ and open index.pug. Once again, **immediately save it as userlist.pug**. Then edit the HTML so it looks like this:
 
+**C:\node\nodetest1\view\userlist.pug**
+```pug
+extends layout
 
+block content
+  h1.
+    User List
+  ul
+    each user, i in userlist
+      li
+        a(href=`mailto:${user.email}`)= user.username
+```
 
+This is saying that we're going to pull in the set of documents we just called userlist over in the route file, and then for each entry (named 'user' during the loop), get the email and username values from the object and put them into our html. We've also got the count — **i** — handy in case we need it, though in this instance we don't.
+
+We're all set. Save that file, and let's restart our node server. Remember how to do that? Go to your command prompt, head for C:\node\nodetest1\ and ctrl-c to kill your server if it's still running from way back before. Then type:
+
+**C:\node\nodetest1\**
+```sh
+C:\node\nodetest1>npm start
+```
+
+Now open your browser and head to http://localhost:3000/userlist and marvel at the results.
+
+(TODO INSERT SCREENSHOT OF PAGE WITH BULLET LIST OF THREE USERS)
+
+You're now pulling data from the DB and spitting it out onto a web page. Nice!
