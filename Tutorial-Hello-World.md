@@ -133,7 +133,7 @@ p Hello, World! Welcome to #{title}
 
 Save the file, go to your command prompt, ctrl-c to kill your server if it's already running, and then type:
 
-**Command C:\node\nodetest1\**
+**C:\node\nodetest1\**
 ```sh
 npm start
 ```
