@@ -95,3 +95,99 @@ A quick note on DB structure: obviously in the long run you're unlikely to be st
 
 Now that we've got one record, let's add a a couple more. In your Mongo console, type the following:
 
+**Mongo Console**
+```sh
+newstuff = [{ "username" : "testuser2", "email" : "testuser2@testdomain.com" }, { "username" : "testuser3", "email" : "testuser3@testdomain.com" }]
+db.users.insert(newstuff);
+```
+
+Note that, yes, we can pass an array with multiple objects to our collection. Handy! Another use of db.usercollection.find().pretty() will show all three records:
+
+**Mongo Console**
+```js
+{
+        "_id" : ObjectId("5202b481d2184d390cbf6eca"),
+        "username" : "testuser1",
+        "email" : "testuser1@testdomain.com"
+}
+{
+        "_id" : ObjectId("5202b49ad2184d390cbf6ecb"),
+        "username" : "testuser2",
+        "email" : "testuser2@testdomain.com"
+}
+{
+        "_id" : ObjectId("5202b49ad2184d390cbf6ecc"),
+        "username" : "testuser3",
+        "email" : "testuser3@testdomain.com"
+}
+```
+
+Now we're going to start actually interacting with the web server and site that we set up earlier. You can quit out of the MongoDB console with ctrl-c or by typing "exit" and hitting enter. We're done here.
+
+### Step 5 – Hook Mongo up to Node
+
+This is where the rubber meets the road. Let's start by building a page that just spits out our DB entries in a mildly pretty form. Here's the HTML we're shooting to generate:
+
+```html
+<ul>
+    <li><a href="mailto:testuser1@testdomain.com">testuser1</a></li>
+    <li><a href="mailto:testuser2@testdomain.com">testuser2</a></li>
+    <li><a href="mailto:testuser3@testdomain.com">testuser3</a></li>
+</ul>
+```
+
+I know this isn't rocket science, but that's the point. We're just doing a simple DB read-and-write in this tutorial, not trying to build a whole website. First things first, we need to add a few lines to our main app.js file—the heart and soul of our app—in order to actually connect to our MongoDB instance. Open C:\node\nodetest1\app.js and at the top you'll see:
+
+**C:\node\nodetest1\app.js**
+```js
+var createError = require('http-errors');
+var express = require('express');
+var path = require('path');
+var cookieParser = require('cookie-parser');
+var logger = require('morgan');
+```
+
+Now add these three lines:
+
+**C:\node\nodetest1\app.js**
+```js
+var express = require('express');
+var path = require('path');
+var favicon = require('serve-favicon');
+var logger = require('morgan');
+var cookieParser = require('cookie-parser');
+var bodyParser = require('body-parser');
+
+// New Code
+var mongo = require('mongodb');
+var monk = require('monk');
+var db = monk('localhost:27017/nodetest1');
+```
+
+These lines tell our app we want to talk to MongoDB, we're going to use Monk to do it, and our database is located at localhost:27017/nodetest1. Note that 27017 is the default port your MongoDB instance should be running on. If for some reason you've changed it, obviously use that port instead. Now look further down in the file, where you have this:
+
+**C:\node\nodetest1\app.js**
+```js
+app.use('/', indexRouter);
+app.use('/users', usersRouter);
+```
+
+We need to do some work here. Those app.use statements (along with the others you'll find in app.js) are establishing middleware for Express. The short, simple explanation is: they're providing custom functions that the rest of your app can make use of. It's pretty straightforward, but due to chaining it needs to come before our route definitions, so that they can make use of it.
+
+**Above** the two lines just mentioned, add the following:
+
+**C:\node\nodetest1\app.js**
+```js
+// Make our db accessible to our router
+app.use(function(req,res,next){
+    req.db = db;
+    next();
+});
+```
+
+**NOTE: If you don't put this above the routing stuff mentioned above (`app.use('/', indexRouter);`), your app WILL NOT WORK.**
+
+We already defined "db" when we added Mongo and Monk to app.js. It's our Monk connection object. By adding this function to app.use, we're adding that object to every HTTP request (ie: "req") our app makes. This is fine and will not cause performance issues. Unlike MySQL, MongoDB connections don't need to be manually opened and closed, so the db object will just be there, not using any resources, until we need it.
+
+So, again, that code needs to go above our routing code. Your entire app.js should look like this, now:
+
