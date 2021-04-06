@@ -17,4 +17,4 @@ If your team or organization would like to apply to be partners in the pre-beta,
     * [[Instructions for scouts|HowTo Scouts]]
     * [[Scouting Lead process instructions|HowTo Scouting Lead]]
     * [[Team Management tasks|HowTo Team Management]]
-  * [[Developer home page|HomeDev]]
+  * [[Developer home page|Developer Homepage]]
