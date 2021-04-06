@@ -162,3 +162,42 @@ OK, now we have some basic structure in there, but we're not quite done. You'll 
   }
 }
 ```
+This is a basic JSON file describing our app and its dependencies. We need to add a few things to it. Specifically, calls for MongoDB and Monk. Let's make our dependencies object look like this:
+
+This is a basic JSON file describing our app and its dependencies. We need to add several things to it to match the Scoutradioz workflow. Some will be used now, and some will be introduced later.
+```json
+"dependencies": {
+    "@firstteam102/http-errors": "^1.0.2",
+    "@firstteam102/monk-fork": "^0.0.2",
+    "@firstteam102/scoutradioz-utilities": "^1.0.49",
+    "bcryptjs": "^2.4.3",
+    "body-parser": "^1.19.0",
+    "colors": "^1.4.0",
+    "dotenv": "^8.2.0",
+    "express": "^4.17.1",
+    "express-async-handler": "^1.1.4",
+    "express-session": "^1.17.1",
+    "express-useragent": "^1.0.15",
+    "log4js": "^6.3.0",
+    "mongodb": "^3.6.6",
+    "passport": "^0.4.1",
+    "passport-local": "^1.0.0",
+    "pug": "^3.0.2",
+    "serve-favicon": "^2.5.0"
+}
+```
+For the curious, here is a short explanation of each dependency.
+- @firstteam102/http-errors: This is a small module that allows for specific HTTP errors to be thrown from within routes.
+- @firstteam102/monk-fork: This is a fork of the Monk database API which utilizes a more up-to-date version of MongoDB.
+- @firstteam102/scoutradioz-utilities: This is our own database utilities package which provides a cleaner and easier way of creating database requests (with additional logging and caching).
+- bcryptjs: This is used for hashing passwords.
+- body-parser: This package makes it easy to get the contents of HTTP requests.
+- colors: Allows colorful logging (not necessary, but a nice-to-have feature)
+- dotenv: Allows for configuration files
+- express: This is the framework that our entire app uses!
+- express-async-handler: Utility that lets us catch errors inside async functions. You'll learn what that means later.
+- express-useragent: Helps us see the useragent of who connects to our website.
+- express-session, passport, and passport-local: We use the three of these for user sign-in and sessions.
+- log4js: A debug logger utility. We use log4js instead of Morgan.
+- pug: This is our view engine, which renders HTML.
+- serve-favicon: This package improves performance when the user requests a favicon.
