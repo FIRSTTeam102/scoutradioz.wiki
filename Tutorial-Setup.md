@@ -60,7 +60,7 @@ We're going to use Express and Pug, but not the Stylus CSS preprocessor (which p
 
 A quick note on indentation: everything is this tutorial has been normalized to 2-space indents. If you want to use four spaces, or actual tabs, that's just fine by me. But, again, YOUR INDENTATION MUST BE CONSISTENT or Pug will throw errors. Not just "all tabs" or "all spaces" but you must be very, very careful to make sure that everything is indented the exact right amount. For example, in Pug, the following:
 
-```
+```pug
 body
   h1
   ul
@@ -69,7 +69,7 @@ body
 
 ... is VERY different from:
 
-```
+```pug
 body
   h1
     ul
@@ -80,13 +80,13 @@ body
 
 Anyway, still in `c:\node` or wherever you're storing your node apps, type this _(change nodetest1 to a different project name if you want)_:
 
-```
+```sh
 express nodetest1
 ```
 
 Hit enter and watch it go. You'll see something like this:
 
-```
+```sh
 C:\node>express nodetest1
    create : nodetest1\
    create : nodetest1\public\
