@@ -251,3 +251,49 @@ Next thing we need to do is modify our route so that we can actually show data t
 
 ### Step 6 – Pull your data from Mongo and display it
 
+Open up C:\node\nodetest1\routes\index.js in your editor. It's still got the index route, and the goofy /helloworld route. Let's add a third:
+
+**C:\node\nodetest1\routes\index.js**
+```js
+/* GET Userlist page. */
+router.get('/userlist', function(req, res) {
+    var db = req.db;
+    var collection = db.get('users');
+    collection.find({}, {}, function(e, users){
+        res.render('./userlist', {
+            "userlist" : users
+        });
+    });
+});
+```
+
+The above is the basic super-bare-bones method of creating a _callback_ to respond to a process which the system might have to wait for. _(TODO Give them the run-down on callback hell and async/await)_
+
+Scoutradioz uses a custom package called "scoutradioz-utilities" to simplify database access.
+
+Add this line to the **top** of the page:
+
+**C:\node\nodetest1\routes\index.js**
+```js
+const utilities = require('@firstteam102/scoutradioz-utilities');
+```
+
+Note that the "scoutradioz-utilities" package is mostly a shorthand. Instead of doing "var db = req.db; var col = db.get(colName)" every time, "await utilities.find(colName, query, options)" is a shorthand to reduce the amount of code needed to be written.
+
+Add another block below the '/userlist' method:
+
+**C:\node\nodetest1\routes\index.js**
+```js
+router.get('/userlist2', async function(req, res) {
+    
+    var users = await utilities.find('users', {}, {});
+    
+    res.render('./userlist', {
+        userlist: users
+    });
+});
+```
+
+
+
+
