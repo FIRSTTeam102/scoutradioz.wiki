@@ -142,6 +142,7 @@ C:\node>express nodetest1
 
 ### Step 4 – Edit Dependencies
 
+#### package.json:
 OK, now we have some basic structure in there, but we're not quite done. You'll note that the express-generator routine created a file called **package.json** in your `nodetest1` _(or whatever you named it)_ directory. Open this up in a text editor and it'll look like this:
 
 ```json
@@ -173,6 +174,7 @@ This is a basic JSON file describing our app and its dependencies. We need to ad
     "bcryptjs": "^2.4.3",
     "body-parser": "^1.19.0",
     "colors": "^1.4.0",
+    "cookie-parser": "^1.4.5",
     "dotenv": "^8.2.0",
     "express": "^4.17.1",
     "express-async-handler": "^1.1.4",
@@ -186,6 +188,8 @@ This is a basic JSON file describing our app and its dependencies. We need to ad
     "serve-favicon": "^2.5.0"
 }
 ```
+Note that this file needs to be valid JSON, or your app won't install, so make sure you have commas after every entry except the final one.
+
 For the curious, here is a short explanation of each dependency.
 - @firstteam102/http-errors: This is a small module that allows for specific HTTP errors to be thrown from within routes.
 - @firstteam102/monk-fork: This is a fork of the Monk database API which utilizes a more up-to-date version of MongoDB.
@@ -193,6 +197,7 @@ For the curious, here is a short explanation of each dependency.
 - bcryptjs: This is used for hashing passwords.
 - body-parser: This package makes it easy to get the contents of HTTP requests.
 - colors: Allows colorful logging (not necessary, but a nice-to-have feature)
+- cookie-parser: Allows us to view and edit cookies.
 - dotenv: Allows for configuration files
 - express: This is the framework that our entire app uses!
 - express-async-handler: Utility that lets us catch errors inside async functions. You'll learn what that means later.
@@ -201,3 +206,70 @@ For the curious, here is a short explanation of each dependency.
 - log4js: A debug logger utility. We use log4js instead of Morgan.
 - pug: This is our view engine, which renders HTML.
 - serve-favicon: This package improves performance when the user requests a favicon.
+
+Now, because we changed our dependencies, there are a few things we need to change from the template to get our app to work.
+#### app.js:
+First, replace the line `var createError = require('http-errors');` with `var e = require('@firstteam102/http-errors');`. This variable "e" contains a few constructors that generate Error objects with status codes.
+
+Next, as we use log4js instead of Morgan, you can remove the line `var logger = require('morgan');`. Then, replace it with this bit of code: (Don't worry about the specifics. What it does is create a formatting configuration that makes it easier to differentiate what script/route the log message came from.)
+
+```js
+var log4js = require('log4js');
+
+//log4js config
+var log4jsConfig = {
+    appenders: { out: { type: 'stdout', layout: {
+        type: 'pattern',
+        //Non-colored pattern layout (default)
+        pattern: '[%x{tier}] [%p] %c.%x{funcName} - %m',
+        tokens: {
+            'tier': logEvent => {
+                if (process.env.ALIAS) return process.env.ALIAS;
+                else return 'LOCAL|' + process.env.TIER;
+            },
+            'funcName': logEvent => {
+                if (logEvent.context && logEvent.context.funcName) {
+                    return logEvent.context.funcName;
+                }
+                else return '';
+            },
+        },
+    } } },
+    categories: { default: { appenders: ['out'], level: 'info' } }
+};
+if( process.env.COLORIZE_LOGS == 'true'){
+    //Colored pattern layout
+    log4jsConfig.appenders.out.layout.pattern = '%[[%d{hh:mm:ss}] [%x{tier}] [%p] %c.%x{funcName} - %]%m';
+}
+log4js.configure(log4jsConfig);
+```
+Next, where it says `app.set('view engine', 'jade');`, we need to rename `'jade'` with `'pug'`. Long story short, Jade had to rename themselves to Pug due to a trademark issue. That is why we had to rename jade to pug in our package.json.
+
+Next, you can remove the line `app.use(logger('dev'));`. This line was for Morgan; log4js is used differently.
+
+Lastly, within the `app.use` statement below the comment about catching 404 errors, replace `next(createError(404));` with `next(new e.NotFoundError());`.
+
+#### .jade -> .pug:
+Now, because of the aforementioned rename from jade to pug, we'll need to open the "views" subfolder and rename all of the `.jade` files to `.pug`. Inside your views subfolder, you should then have `error.pug`, `index.pug`, and `layout.pug`.
+
+
+### Step 5 - Install Dependencies
+Now we've defined our dependencies and we're ready to go. Note that the version numbers for those two modules are current as of the latest update, but new versions of NPM modules are frequently rolled out. These versions are proven to work with this tutorial; if you go with the latest versions, I'm afraid you're on your own.
+
+Return to your command prompt, cd to your nodetest1 directory, and type this:
+```
+npm install
+```
+That will read the JSON file we just edited and install all the stuff listed in the dependencies object (yes, including Express – we installed the generator globally, but we still have to install the actual module inside this one particular project). 
+
+Once NPM has run its course, you should have a node_modules directory which contains all of our dependencies for this tutorial. You can ignore the two warnings the install process generates. They're not an issue for this tutorial.
+
+You now have a fully-functioning app ready and waiting to run, so let's test out our web server! Type the following:
+```
+npm start
+```
+Hit enter, and you'll get this:
+```sh
+> application-name@0.0.1 start D:\sites\node\nodetest1
+> node ./bin/www
+```
