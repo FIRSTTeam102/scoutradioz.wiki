@@ -1,4 +1,4 @@
-_This continues from [[part 0 and part1|Tutorial Setup]] of the tutorial track_
+_This continues from [[Part 0 and Part 1|Tutorial #1: Setup]] of the tutorial track._
 
 ## Part II – OK, Fine, let's do "Hello, World!"
 
