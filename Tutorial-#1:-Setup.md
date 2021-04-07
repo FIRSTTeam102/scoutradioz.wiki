@@ -102,53 +102,53 @@ body
 
 (that second piece of code would nest the UL inside of the H1 ... which you obviously don't want).
 
-Anyway, still in `c:\node` or wherever you're storing your node apps, type this _(change nodetest1 to a different project name if you want)_:
+Anyway, still in `c:\node` or wherever you're storing your node apps, type this _(change "tutorial" to a different project name if you want)_:
 
 ```sh
-express nodetest1
+express tutorial
 ```
 **Note:** If you get an error saying that running scripts is disabled on your system, check part 0a above.
 
 Hit enter and watch it go. You'll see something like this:
 
 ```sh
-C:\node>express nodetest1
-   create : nodetest1\
-   create : nodetest1\public\
-   create : nodetest1\public\javascripts\
-   create : nodetest1\public\images\
-   create : nodetest1\public\stylesheets\
-   create : nodetest1\public\stylesheets\style.css
-   create : nodetest1\routes\
-   create : nodetest1\routes\index.js
-   create : nodetest1\routes\users.js
-   create : nodetest1\views\
-   create : nodetest1\views\error.jade
-   create : nodetest1\views\index.jade
-   create : nodetest1\views\layout.jade
-   create : nodetest1\app.js
-   create : nodetest1\package.json
-   create : nodetest1\bin\
-   create : nodetest1\bin\www
+C:\node>express tutorial
+   create : tutorial\
+   create : tutorial\public\
+   create : tutorial\public\javascripts\
+   create : tutorial\public\images\
+   create : tutorial\public\stylesheets\
+   create : tutorial\public\stylesheets\style.css
+   create : tutorial\routes\
+   create : tutorial\routes\index.js
+   create : tutorial\routes\users.js
+   create : tutorial\views\
+   create : tutorial\views\error.jade
+   create : tutorial\views\index.jade
+   create : tutorial\views\layout.jade
+   create : tutorial\app.js
+   create : tutorial\package.json
+   create : tutorial\bin\
+   create : tutorial\bin\www
 
    change directory:
-     > cd nodetest1
+     > cd tutorial
 
    install dependencies:
      > npm install
 
    run the app:
-     > SET DEBUG=nodetest1:* & npm start
+     > SET DEBUG=tutorial:* & npm start
 ```
 
 ### Step 4 – Edit Dependencies
 
 #### package.json:
-OK, now we have some basic structure in there, but we're not quite done. You'll note that the express-generator routine created a file called **package.json** in your `nodetest1` _(or whatever you named it)_ directory. Open this up in a text editor and it'll look like this:
+OK, now we have some basic structure in there, but we're not quite done. You'll note that the express-generator routine created a file called **package.json** in your `tutorial` _(or whatever you named it)_ directory. Open this up in a text editor and it'll look like this:
 
 ```json
 {
-  "name": "nodetest1",
+  "name": "tutorial",
   "version": "0.0.0",
   "private": true,
   "scripts": {
@@ -216,7 +216,7 @@ First, replace the line `var createError = require('http-errors');` with `var e 
 
 Next, as we use log4js instead of Morgan, you can remove the line `var logger = require('morgan');`. Then, replace it with this bit of code: (Don't worry about the specifics. What it does is create a formatting configuration that makes it easier to differentiate what script/route the log message came from.)
 
-**C:\node\nodetest1\app.js**
+**C:\node\tutorial\app.js**
 ```js
 var log4js = require('log4js');
 
@@ -260,7 +260,7 @@ Now, because of the aforementioned rename from jade to pug, we'll need to open t
 ### Step 5 - Install Dependencies
 Now we've defined our dependencies and we're ready to go. Note that the version numbers for those two modules are current as of the latest update, but new versions of NPM modules are frequently rolled out. These versions are proven to work with this tutorial; if you go with the latest versions, I'm afraid you're on your own.
 
-Return to your command prompt, cd to your nodetest1 directory, and type this:
+Return to your command prompt, cd to your tutorial directory, and type this:
 ```
 npm install
 ```
@@ -274,7 +274,7 @@ npm start
 ```
 Hit enter, and you'll get this:
 ```sh
-> application-name@0.0.1 start D:\sites\node\nodetest1
+> application-name@0.0.1 start D:\sites\node\tutorial
 > node ./bin/www
 ```
 Everything working? Awesome! Open a browser and head for http://localhost:3000 where you will see a welcome to Express page.
