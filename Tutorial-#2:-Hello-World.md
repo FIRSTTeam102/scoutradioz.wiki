@@ -174,5 +174,4 @@ SO ... with the server restarted, navigate to http://localhost:3000/helloworld a
 
 ![Our working Hello World page!](https://raw.githubusercontent.com/FIRSTTeam102/ScoringApp-Serverless/master/wiki/tutorial-helloworld.png)
 
-OK! So now we've got our router routing us to our view, which we are viewing. Let's do some modeling. I'll give you a moment if you need to fix your hair or makeup.
-
+OK! So now we've got our router routing us to our view, which we are viewing. Let's do some modeling. I'll give you a moment if you need to fix your hair or makeup. Head to [[Tutorial #2: Using Our Database]] to proceed.
