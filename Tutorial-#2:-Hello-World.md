@@ -2,9 +2,9 @@ _This continues from [[Part 0 and Part 1|Tutorial #1: Setup]] of the tutorial tr
 
 ## Part II – OK, Fine, let's do "Hello, World!"
 
-Fire up Visual Studio Code. Point it at your nodetest1 directory and open **app.js**. This is kind of the heart of your, well, app. Not a big surprise there. Here's a breakdown of what you're going to see (after the changes in Part 1):
+Fire up Visual Studio Code. Point it at your tutorial directory and open **app.js**. This is kind of the heart of your, well, app. Not a big surprise there. Here's a breakdown of what you're going to see (after the changes in Part 1):
 
-**C:\node\nodetest1\app.js**
+**C:\node\tutorial\app.js**
 ```js
 var e = require('@firstteam102/http-errors');
 var express = require('express');
@@ -43,16 +43,16 @@ var indexRouter = require('./routes/index');
 var usersRouter = require('./routes/users');
 ```
 
-This creates a bunch of basic JavaScript variables and ties them to certain packages, dependencies, node functionality, and routes. Routes are kind of like controllers in this setup – they direct traffic and also contain some programming logic (you can establish a more traditional MVC architecture with Express if you like. That's outside of the scope of this article). Back when we set up this project, Express created all of this stuff for us. We're going to totally ignore the user route for now and just work in the top level route (controlled by c:\node\nodetest1\routes\index.js).
+This creates a bunch of basic JavaScript variables and ties them to certain packages, dependencies, node functionality, and routes. Routes are kind of like controllers in this setup – they direct traffic and also contain some programming logic (you can establish a more traditional MVC architecture with Express if you like. That's outside of the scope of this article). Back when we set up this project, Express created all of this stuff for us. We're going to totally ignore the user route for now and just work in the top level route (controlled by c:\node\tutorial\routes\index.js).
 
-**C:\node\nodetest1\app.js**
+**C:\node\tutorial\app.js**
 ```js
 var app = express();
 ```
 
 This one's important. It instantiates Express and assigns our app variable to it. The next section uses this variable to configure a bunch of Express stuff.
 
-**C:\node\nodetest1\app.js**
+**C:\node\tutorial\app.js**
 ```js
 // view engine setup
 app.set('views', path.join(__dirname, 'views'));
@@ -67,11 +67,11 @@ app.use('/', indexRouter);
 app.use('/users', usersRouter);
 ```
 
-This tells the app where to find its views, what engine to use to render those views (Pug), and calls a few methods to get things up and running. Note also that the final line of the second block is telling Express to serve static objects from the /public/ dir, but to make them actually seem like they're coming from the top level (it also does this with the views directory). For example, the images directory is `c:\node\nodetest1\public\images` ... but it is accessed at http://localhost:3000/images.
+This tells the app where to find its views, what engine to use to render those views (Pug), and calls a few methods to get things up and running. Note also that the final line of the second block is telling Express to serve static objects from the /public/ dir, but to make them actually seem like they're coming from the top level (it also does this with the views directory). For example, the images directory is `c:\node\tutorial\public\images` ... but it is accessed at http://localhost:3000/images.
 
 That final block, the last two lines, is important. It's telling Express that requests to `http://localhost:3000/` should use the index router (which is defined up near the top of the file), and requests to `http://localhost:3000/users` should use the users router file.
 
-**C:\node\nodetest1\app.js**
+**C:\node\tutorial\app.js**
 ```js
 // catch 404 and forward to error handler
 app.use(function(req, res, next) {
@@ -92,7 +92,7 @@ app.use(function(err, req, res, next) {
 
 These are error handlers for development and production (and 404's). We're not really worrying about the difference between those two right now, but basically if your app is in development mode, your errors will give you more information. Obviously you don't want to print a stack trace out on a production site that anyone on the web can see.
 
-**C:\node\nodetest1\app.js**
+**C:\node\tutorial\app.js**
 ```js
 module.exports = app;
 ```
@@ -103,7 +103,7 @@ Now then, let's make stuff. We're not going to just stick "Hello, World!" on our
 
 We're going to start by adding a new app.use directive to app.js. Find the section that looks like this:
 
-**C:\node\nodetest1\app.js**
+**C:\node\tutorial\app.js**
 ```js
 app.use('/', indexRouter);
 app.use('/users', usersRouter);
@@ -113,7 +113,7 @@ These directives are telling Express what route files to use. Now, normally I'd 
 
 Remember that the Express scaffolding already defined the "routes" variable and pointed it at the index router. We're going to add a "helloworld" method to that router which will render a different page than the default. In your text editor, open up your routes folder, find index.js, and open it. It will look like this:
 
-**C:\node\nodetest1\routes\index.js**
+**C:\node\tutorial\routes\index.js**
 ```js
 var express = require('express');
 var router = express.Router();
@@ -130,7 +130,7 @@ Pretty sparse, right? Basically we're requiring our Express functionality, then 
 
 We can easily clone that get function for another page, so let's do that. At the bottom of the file, just **above** the module.exports line, add this code:
 
-**C:\node\nodetest1\routes\index.js**
+**C:\node\tutorial\routes\index.js**
 ```js
 /* GET Hello World page. */
 router.get('/helloworld', function(req, res) {
@@ -142,7 +142,7 @@ That's all it takes to handle routing the URI, but we don't have any actual page
 
 Now take a look at the code:
 
-**C:\node\nodetest1\views\helloworld.pug**
+**C:\node\tutorial\views\helloworld.pug**
 ```pug
 extends layout
 
@@ -161,7 +161,7 @@ Save the file, go to your command prompt, and ctrl-c to kill your server if it's
 
 Now is a good time to tell you about **nodemon.** Normally, if you run `npm start` to run your server, you will have to restart the server any time you make a change to the js server code, such as app.js or the route files. But if you use Nodemon, it will detect file changes, and automatically restart whenever it detects that a server (.js) file is changed. That's why we installed Nodemon in Part 1. Now, let's run it:
 
-**C:\node\nodetest1\**
+**C:\node\tutorial\**
 ```sh
 nodemon ./bin/www
 ```
