@@ -210,10 +210,13 @@ For the curious, here is a short explanation of each dependency.
 
 Now, because we changed our dependencies, there are a few things we need to change from the template to get our app to work.
 #### app.js:
+Don't worry about exactly what you're writing just yet. We'll go into detail in Part 2.
+
 First, replace the line `var createError = require('http-errors');` with `var e = require('@firstteam102/http-errors');`. This variable "e" contains a few constructors that generate Error objects with status codes.
 
 Next, as we use log4js instead of Morgan, you can remove the line `var logger = require('morgan');`. Then, replace it with this bit of code: (Don't worry about the specifics. What it does is create a formatting configuration that makes it easier to differentiate what script/route the log message came from.)
 
+**C:\node\nodetest1\app.js**
 ```js
 var log4js = require('log4js');
 
