@@ -163,7 +163,7 @@ Save the file, go to your command prompt, and ctrl-c to kill your server if it's
 
 Now is a good time to tell you about **nodemon.** Normally, if you run `npm start` to run your server, you will have to restart the server any time you make a change to the js server code, such as app.js or the route files. But if you use Nodemon, it will detect file changes, and automatically restart whenever it detects that a server (.js) file is changed. That's why we installed Nodemon in Part 1. Now, let's run it:
 
-**C:\node\tutorial\**
+**C:\node\tutorial**
 ```sh
 nodemon ./bin/www
 ```
