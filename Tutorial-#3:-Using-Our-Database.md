@@ -1,5 +1,7 @@
 _This continues from [[Part 2|Tutorial #2: Hello World]] of the tutorial track._
 
+_Credit goes to Christopher Buecheler for his April 2018 version of [[The Dead-Simple Step-By-Step Guide for Front-End Developers to Getting Up and Running With Node.JS, Express, and MongoDB|https://web.archive.org/web/20180917062700/https://closebrace.com/tutorials/2017-03-02/the-dead-simple-step-by-step-guide-for-front-end-developers-to-getting-up-and-running-with-nodejs-express-and-mongodb]] - the content below is his text and content tweaked in places for Scoutradioz specifics._
+
 ## Part III – Create our DB and read from it
 
 ### Step 1 - Install MongoDB
