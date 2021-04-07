@@ -10,8 +10,12 @@ This tutorial is a work in progress. As we add to it and fill it out, you'll wal
 
 ## **Syllabus**
 
-1. [[Tutorial #1: Setup]]
-1. [[Tutorial #2: Hello World]]
+1. Hello World Tutorial
+  1. [[Tutorial #1: Setup]]
+  1. [[Tutorial #2: Hello World]]
+  1. [[Tutorial #3: ]]
+
+## **Older docs**
 
   * **[[LEMoN Tutorial]]**
   * **[[Wiki Style Guide]]**
