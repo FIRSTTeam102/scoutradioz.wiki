@@ -4,7 +4,7 @@ This is the homepage for developers and/or folks interested in the internals of 
 
 ## **Docs**
 
-  * **[[LEMoN Tutorial|Tutorial]]** - learn how to build and contribute to the app!
+  * **[[LEMoN tech stack training|Training]]** - learn how to build and contribute to the app!
   * **[[Wiki Style Guide]]**
     * [[Wiki formatting test page]]
   * **Setting up for development**
