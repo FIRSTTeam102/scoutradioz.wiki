@@ -18,6 +18,7 @@ Software to download & install (if you don't already have them):
 * Visual Studio Code (IDE): https://code.visualstudio.com 
 * Git: https://git-scm.com/downloads 
 * MongoDB Community Server: https://www.mongodb.com/try/download/community 
+* MongoDB Database Tools: https://www.mongodb.com/try/download/database-tools (Select the "zip" option.)
 * NodeJS: https://nodejs.org/en/ _(Download LTS version)_
 
 ### Part 0a: Make sure scripts can run on the system
@@ -278,4 +279,34 @@ Everything working? Awesome! Open a browser and head for http://localhost:3000 w
 
 You are now running your own Node JS webserver, with the Express engine and Pug HTML preprocessor installed. Not so tough, huh?
 
-Head on over to [[Tutorial #2: Hello World]] to continue!
+On the next page we will be creating our Hello World - but first, let's get the database installed.
+
+### Step 6 - Install MongoDB
+When you run the MongoDB Community installer, there will be a few settings you might not be sure of. Let's go through it step by step:
+
+1. On the welcome page, hit Next.
+1. After reading the EULA, click Accept and Next.
+1. Where it gives you the option to either install Complete or Custom, select Complete.
+1. Now, it'll ask you to install MongoD as a service. As we're just setting up a development environment, we won't want to do that. Uncheck "Install MongoD as a Service" and hit Next.
+1. Now, it'll ask you to install Compass, which is a handy GUI-based browser for Mongo. We'd recommend installing it.
+1. Finally, proceed with the installation.
+
+#### Adding to your system PATH
+
+In order to run the MongoDB server and client from the command line, you will need to add it to your system PATH. In the Windows search bar, type "environment variables". Click the option titled "Edit the system environment variables". In the dialog that opens, click "Environment Variables".
+
+![System Properties dialog](https://raw.githubusercontent.com/FIRSTTeam102/ScoringApp-Serverless/master/wiki/tutorial-setup-systemproperties.png)
+
+Next, find where it says "Path" and double click on it.
+
+![Environment Variables dialog](https://raw.githubusercontent.com/FIRSTTeam102/ScoringApp-Serverless/master/wiki/tutorial-setup-environmentvariables.png)
+
+Here is a list of all the folders in your system PATH. By adding your MongoDB install filepath here, you'll be able to run its commands from any terminal. Click "New", and paste in the filepath to mongod.exe - Most likely, it will be `C:\Program Files\MongoDB\Server\4.4\bin`.
+
+![Adding MongoDB to system PATH](https://raw.githubusercontent.com/FIRSTTeam102/ScoringApp-Serverless/master/wiki/tutorial-setup-mongopath.png)
+
+#### Adding MongoDB Tools
+
+Recently, they stopped including database tools with the MongoDB Community Server installer, so you'll need to install them separately. Open the MongoDB Database Tools zip file that you downloaded. Navigate to `mongodb-database-tools-windows-(version)/bin`. You should see `mongodump.exe` and `mongoexport.exe`, among others. Select all the files in there and click Copy. In a new File Explorer window, navigate to your MongoDB Server install directory (it's the filepath you just added to your system PATH). Now, paste into the same place that contains `mongod.exe` and others. Now, you will be able to use the MongoDB database tools such as mongodump from any terminal as well!
+
+Now that we've gotten everything set up, it's time to make a "Hello World"! Go to [[Tutorial #2: Hello World]] to proceed.
