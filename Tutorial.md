@@ -10,7 +10,8 @@ This tutorial is a work in progress. As we add to it and fill it out, you'll wal
 
 ## **Syllabus**
 
-1. [[The (Updated) Dead-Simple Step-By-Step Guide for Front-End Developers to Getting Up and Running With Node.JS, Express, and MongoDB|Tutorial Setup]]
+1. [[Tutorial #1: Setup]]
+1. [[Tutorial #2: Hello World]]
 
   * **[[LEMoN Tutorial]]**
   * **[[Wiki Style Guide]]**
