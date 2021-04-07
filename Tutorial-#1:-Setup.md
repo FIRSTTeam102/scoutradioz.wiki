@@ -12,6 +12,8 @@ We're going to show you how to get all of this stuff set up. We're lightly assum
 
 Your app will look pretty, it will connect to a DB, it'll get some results, and it'll do stuff with those results. Then for kicks we'll also make it save data to the DB. Through it all, Chris will explain what the code does, and how to write it, instead of just giving you massive functions to stare at. We'll go from nothing even installed, to a DB-driven web app written in a language you fully understand, and the foundation necessary to build additional functionality into your app. And we'll do it in about 60 minutes of installation and coding time.
 
+**Note:** While the setup steps described here are oriented for Windows, this entire workflow can be installed on Linux. The setup process is similar on Linux. *(If you'd like us to include steps for Linux in the tutorial, let us know by creating an Issue.)*
+
 ## Part 0 - Download all the things
 
 Software to download & install (if you don't already have them):
