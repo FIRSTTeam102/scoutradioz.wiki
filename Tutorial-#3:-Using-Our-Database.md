@@ -8,7 +8,7 @@ We're leaving our text editor for a bit and diving into the terminal. Make sure 
 
 Instead of opening separate command prompt windows, VS Code has a trick up its sleeve. If you are using VS Code, hit Ctrl + ` on your keyboard (or click View -> Terminal). You can have as many command prompts as you want, all in the same window as your text editor! Click the + to add new instances, the trash can to close an instance, and the x to hide the terminal.
 
-TODO: vscode screenshot
+![Integrated Terminal in VS Code](https://raw.githubusercontent.com/FIRSTTeam102/ScoringApp-Serverless/master/wiki/tutorial-vscode-terminal.png)
 
 ### Step 2 - Run mongod and mongo
 
@@ -332,13 +332,14 @@ We're all set. Save that file. If you're using Nodemon, it will automatically re
 
 Now open your browser and head to http://localhost:3000/userlist and marvel at the results.
 
-TODO: userlist screenshot
+![Screenshot of our working userlist](https://raw.githubusercontent.com/FIRSTTeam102/ScoringApp-Serverless/master/wiki/tutorial-userlist.png)
 
 You're now pulling data from the DB and spitting it out onto a web page. Nice!
 
 *Note: Getting an error? Pug is super nitpicky with its spacing. You cannot mix spaces with tabs, and "each" loops must have their contents indented. I'd recommend using tabs instead of spaces. At the bottom of the VS Code window, you'll see a button saying Tab Size: 4. After you click it, a dialog will appear at the top of the screen. Click "Indent using tabs" and then "Tab size: 4". To auto convert spaces to tabs, click the button again then Convert Spaces to Tabs.*
 
-TODO: vscode screenshots
+![""](https://raw.githubusercontent.com/FIRSTTeam102/ScoringApp-Serverless/master/wiki/tutorial-vscode-tabs-1.png)
+!["Screen recording"](https://raw.githubusercontent.com/FIRSTTeam102/ScoringApp-Serverless/master/wiki/tutorial-vscode-tabs.gif)
 
 ## Part III... section 2 - The holy grail: Writing to the DB
 
@@ -374,7 +375,7 @@ Here we're creating a form with the ID "formAddUser" (I like to preface my IDs w
 
 Save all your files and go to http://localhost:3000/newuser, and you'll see your form in all its glory.
 
-TODO screenshot
+![New User page](https://raw.githubusercontent.com/FIRSTTeam102/ScoringApp-Serverless/master/wiki/tutorial-newuser.png)
 
 Go ahead and submit. Enjoy the 404 error. We're about to fix that.
 
@@ -424,11 +425,11 @@ Are there smoother ways to do this? Absolutely. We're staying as bare-bones as p
 
 **Make sure mongod is running!** Assuming your server is running, which it should be, return to your web browser and point it at http://localhost:3000/newuser again. There's our exciting form, just like before. Except now let's fill in some values before we hit submit. I went with username "ScoutradiozRocks" and email "ScoutradiozRocks@scoutradioz.com"... you can go with whatever you'd like.
 
-TODO email input
+![Inputting stuff to newuser](https://raw.githubusercontent.com/FIRSTTeam102/ScoringApp-Serverless/master/wiki/tutorial-newuser-2.png)
 
 Click submit, and check it out ... we're back at /userlist and there's our new entry!
 
-TODO new userlist
+![Userlist, with new data](https://raw.githubusercontent.com/FIRSTTeam102/ScoringApp-Serverless/master/wiki/tutorial-userlist-2.png)
 
 We are officially reading and writing from a MongoDB database using Node.js, Express, and Pug. You are now what the kids call a "full stack" developer (probably not a GOOD one, just yet, but I didn't promise that).
 
