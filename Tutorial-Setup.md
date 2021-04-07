@@ -273,3 +273,9 @@ Hit enter, and you'll get this:
 > application-name@0.0.1 start D:\sites\node\nodetest1
 > node ./bin/www
 ```
+Everything working? Awesome! Open a browser and head for http://localhost:3000 where you will see a welcome to Express page.
+![Screenshot of the initial "Welcome to Express" page.](https://raw.githubusercontent.com/FIRSTTeam102/ScoringApp-Serverless/master/wiki/tutorial-setup-initialrun.png)
+
+You are now running your own Node JS webserver, with the Express engine and Pug HTML preprocessor installed. Not so tough, huh?
+
+Head on over to [[Tutorial #2: Hello World]] to continue!
