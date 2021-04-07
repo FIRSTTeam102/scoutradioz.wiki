@@ -10,10 +10,57 @@ This tutorial is a work in progress. As we add to it and fill it out, you'll wal
 
 ## **Syllabus**
 
-1. Hello World Tutorial
-  1. [[Tutorial #1: Setup]]
-  1. [[Tutorial #2: Hello World]]
-  1. [[Tutorial #3: ]]
+1. "Hello World" tutorial
+    * [[Tutorial #1: Setup]]
+    * [[Tutorial #2: Hello World]]
+    * [[Tutorial #3: Using Our Database]]
+1. Source control
+    * TODO (.gitignore, node_modules, etc.)
+1. Designing an application
+    * Architecture
+    * Feature layout
+    * "Imageboard"
+1. Coding best practices
+    * Good coding practice
+    * Logging
+    * Eslint
+1. User accounts
+    * Authentication
+    * Administration and user preferences
+    * Security / roles
+1. CSS and custom stylesheets
+    * Responsive design
+    * Static files
+    * Web UI menus
+1. View best practices
+    * Layout
+    * Mixin functions
+    * Clean code
+1. Route best practices
+    * Multiple routes
+    * Async/await
+    * Middleware functions
+1. Image uploading
+    * File storage
+    * AvatarStorage
+1. Databases and data structures
+    * Mongo queries
+    * Scoutradioz-Utilities
+    * DB update scripts
+1. Database maintenance
+    * TODO (cloning, backups, restores, etc.)
+1. Error handling and info messages
+    * Alerts
+    * Notification cards
+1. Making REST calls
+    * TBA (The Blue Alliance) APIs
+1. AWS (Amazon Web Services)
+    * Lambda
+    * API Gateway
+    * S3
+    * Configuration management and YAML
+    * MongoDB Atlas
+    * CloudWatch
 
 ## **Older docs**
 
