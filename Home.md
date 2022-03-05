@@ -1,4 +1,4 @@
-![Scoutradioz logo](https://scoutradioz.s3.amazonaws.com/prod/images/brand-logos/scoutradioz-black-lg.png)
+![Scoutradioz logo](https://scoutradioz.s3.amazonaws.com/prod/images/brand-logos/scoutradioz-black-border-md.png)
 
 Welcome to the Wiki, a place for comprehensive documentation on the ["Scoutradioz" scouting-as-a-service platform](https://scoutradioz.com) developed and maintained by [FRC Team 102 "The Gearheads"](https://team102.org/). If you find information out of date, please contact the team.
 
