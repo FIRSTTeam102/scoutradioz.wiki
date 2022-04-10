@@ -61,6 +61,10 @@ This tutorial is a work in progress. As we add to it and fill it out, you'll wal
     * Configuration management and YAML
     * MongoDB Atlas
     * CloudWatch
+1. Legal aspects of OSS (open source software)
+    * Licensing (AGPLv3, etc.)
+    * Trademarks
+    * Patents
 
 ## **Older docs**
 
