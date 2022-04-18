@@ -19,4 +19,6 @@ If your team or organization would like to apply to be partners in the pre-beta,
     * [[Team Management tasks|HowTo Team Management]]
   * [[Developer home page|Developer Homepage]]
 
+## **QR code sharing**
+
 _[Click here to pull up the QR code](https://raw.githubusercontent.com/FIRSTTeam102/ScoringApp-Serverless/master/wiki/qr-code.png)_
