@@ -1,6 +1,6 @@
 # For scouters with logins ONLY:
 
-_For iPhone users: Make sure your camera is [set to "Most compatible" and not "High Efficiency"](https://emilykimphotography.com/quick-iphone-camera-settings-trick/)_
+_iPhone users: Make sure your camera is [set to "Most compatible" and not "High Efficiency"](https://emilykimphotography.com/quick-iphone-camera-settings-trick/)_
 
 1. Go to the [Scoutradioz](https://scoutradioz.com/) website
 1. Choose your team/organization
