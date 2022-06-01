@@ -1,5 +1,5 @@
 ### Custom properties of Express objects
-[https://expressjs.com/en/4x/api.html](https://expressjs.com/en/4x/api.html)
+[Express API](https://expressjs.com/en/4x/api)
 * **req**: Request and request-related custom methods.
   * **user**: Logged-in user.
     * Data structure of user can be found in [[Data structures]]
@@ -29,7 +29,7 @@ Custom middleware functions are located inside `helpers/usefunctions.ts`. This i
 * `getLocaleName(locale, inLocale?)` - returns the human readable name of a locale by its ID (`en` -> `English`), optionally in another locale
 * `getLocaleDir(locale)` - returns if the locale is either `ltr` or `rtl`
 
-A locale id refers to an [https://en.wikipedia.org/wiki/ISO_639-1](ISO 639-1) language code (like `en` or `fr`), optionally with a dash and a region code (like `en-us` or `fr-ca`). All locale ids are dealt with in lowercase.
+A locale id refers to an [ISO 639-1](https://en.wikipedia.org/wiki/ISO_639-1) language code (like `en` or `fr`), optionally with a dash and a region code (like `en-us` or `fr-ca`). All locale ids are dealt with in lowercase.
 
 #### Parameters
 Parameters can be passed to message functions as an object. Keys in the message (written as `{key}`) will be replaced with the value of that key in the object.
