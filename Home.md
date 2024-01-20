@@ -6,6 +6,10 @@ Welcome to the Wiki, a place for comprehensive documentation on the ["Scoutradio
 
 _Click for [a narrative introduction to the application and how it works](https://docs.google.com/document/d/1LKbmF83YbpkXPSjIl8pGu3rsM15A88S_QTmVss1mxLk/edit#)!_
 
+Additional resources:
+* [Scoutradioz Tech Tour](https://docs.google.com/presentation/d/1vPV5WeWNSdVUS1nEri1oebuL1d--zBKk7xAxE-jqEws/edit#slide=id.gcb9a0b074_1_0)
+* [From Re-use to Global Use: The Five Year Journey of Scoutradioz](https://docs.google.com/presentation/d/1tMi4Oq2hQm3_xFlS_Lom_u-OZLErpXwP7lW-QxkdbQM/edit#slide=id.gcb9a0b074_1_0) _(as presented at [StuySplash 2024](https://stuypulse.com/resources/stuysplash))_
+
 ## **Interested in trying out the platform?**
 
 If your team or organization would like to apply to be partners in the pre-beta, [please fill out this form](http://bit.ly/SR_request_eap) thanks!
