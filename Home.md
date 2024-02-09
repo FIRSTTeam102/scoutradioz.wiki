@@ -21,6 +21,7 @@ If your team or organization would like to apply to be partners in the pre-beta,
     * [[Instructions for scouts|HowTo Scouts]]
     * [[Scouting Lead process instructions|HowTo Scouting Lead]]
     * [[Team Management tasks|HowTo Team Management]]
+    * [[How to create the scouting form JSON|HowTo Form JSON]]
   * [[Developer home page|Developer Homepage]]
 
 ## **QR code sharing**
