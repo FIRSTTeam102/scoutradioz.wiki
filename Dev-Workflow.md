@@ -36,7 +36,7 @@ The one major feature missing in the database snapshot is an API key for The Blu
 
 Check *\*Info on the developer script* at the bottom for more info on what happens behind the scenes with `yarn dev`.
 
-# Here be dragons... DEPRECATED INFO
+# Here be dragons... POSSIBLY OUTDATED INFO
 The document below was last updated in November of 2022, it may contain some outdated information.
 
 ## Visual Studio Code
