@@ -4,8 +4,8 @@ _Calling this "new" may be a bit of a trap because it may be months before this 
 
 To use the new Docker workflow, make sure to have [Visual Studio Code](https://code.visualstudio.com) and [Docker Desktop](https://www.docker.com/products/docker-desktop/) installed. ([MongoDB Compass](https://www.mongodb.com/try/download/compass) is additionally recommended but not required.) Then:
 
-1. Open the project in VS Code
-1. On the bottom left of the screen, click the button that looks like `> <`, then click *Reopen in Container*.
+1. Start VS Code and run Dev Containers: Clone Repository in Named Container Volume... from the Command Palette (F1).  [name it **Scoutradioz**]
+1. And then enter the repo url
 1. It'll take a while for the container to set up. Once it's ready, open a new terminal window (Ctrl + \`) and then run `yarn dev`. It may take a while to get started, but the website should launch and be accessible at http://localhost:3000.
 
 As part of the docker setup process, a trimmed-down snapshot of the Scoutradioz database will be imported into a new volume on your local machine.
