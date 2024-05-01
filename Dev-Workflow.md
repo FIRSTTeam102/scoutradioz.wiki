@@ -2,7 +2,11 @@
 
 _Calling this "new" may be a bit of a trap because it may be months before this is updated. But with that aside..._
 
-To use the new Docker workflow, make sure to have [Visual Studio Code](https://code.visualstudio.com) and [Docker Desktop](https://www.docker.com/products/docker-desktop/) installed. ([MongoDB Compass](https://www.mongodb.com/try/download/compass) is additionally recommended but not required.) Then:
+To use the new Docker workflow, make sure to have [Visual Studio Code](https://code.visualstudio.com) and [Docker Desktop](https://www.docker.com/products/docker-desktop/) installed. ([MongoDB Compass](https://www.mongodb.com/try/download/compass) is additionally recommended but not required.)
+
+> Special note: If you only have 8GB of RAM (as opposed to 16 or more), it's recommended that you specifically instruct WSL (Windows Subsystem for Linux) to use fixed amounts of memory - see the ** note at the bottom of this page.
+
+Next:
 
 1. Start VS Code and run Dev Containers: Clone Repository in Named Container Volume... from the Command Palette (F1).  [name it **Scoutradioz**]
 1. And then enter the repo url
@@ -84,6 +88,14 @@ The document below was last updated in November of 2022, it may contain some out
     - If you wish to change where your database is located, set an environment variable `MONGODB_PATH` to specify where the database should be opened.
 1. To restart Primary and Upload, simply type `rs` into the console and press enter.
 
+## ** If you only have 8GB of RAM:
+1. Open File Explorer and navigate to `C:\Users\{yourWindowsUsername}`
+1. Create a file called **.wslconfig**
+1. In this file put the following contents:
+> [wsl2]
+memory=5GB
+processors=4
+swap=6GB
 
 ---
 
