@@ -90,7 +90,7 @@ The document below was last updated in November of 2022, it may contain some out
 
 ## ** If you only have 8GB of RAM:
 1. Open File Explorer and navigate to `C:\Users\{yourWindowsUsername}`
-1. Create a file called **.wslconfig**
+1. Create a file called **.wslconfig** (NB, it must start with a period! '.')
 1. In this file put the following contents:
 ```
 [wsl2]
@@ -98,6 +98,7 @@ memory=5GB
 processors=4
 swap=6GB
 ```
+_(tune as needed)_
 
 ---
 
