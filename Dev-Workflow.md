@@ -93,9 +93,9 @@ The document below was last updated in November of 2022, it may contain some out
 1. Create a file called **.wslconfig**
 1. In this file put the following contents:
 > [wsl2]
-memory=5GB
-processors=4
-swap=6GB
+> memory=5GB
+> processors=4
+> swap=6GB
 
 ---
 
