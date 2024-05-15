@@ -1,6 +1,4 @@
-# Shiny new devcontainer
-
-_Calling this "new" may be a bit of a trap because it may be months before this is updated. But with that aside..._
+## Devcontainer (recommended workflow)
 
 To use the new Docker workflow, make sure to have [Visual Studio Code](https://code.visualstudio.com) and [Docker Desktop](https://www.docker.com/products/docker-desktop/) installed. ([MongoDB Compass](https://www.mongodb.com/try/download/compass) is additionally recommended but not required.)
 
@@ -40,42 +38,39 @@ The one major feature missing in the database snapshot is an API key for The Blu
 
 Check *\*Info on the developer script* at the bottom for more info on what happens behind the scenes with `yarn dev`.
 
-# Here be dragons... POSSIBLY OUTDATED INFO
-The document below was last updated in November of 2022, it may contain some outdated information.
-
 ## Visual Studio Code
 1. Open **Visual Studio Code**
 1. _If ScoringApp-Serverless is not already open:_ **File > Open Folder** or **Ctrl + K, Ctrl + O;** then open the folder containing this repository
 1. **Ctrl + `** to open terminal
    1. Make sure either PowerShell or cmd is selected in the dropdown
-   1. Enter `npm setup` to update dependencies (in the background, it runs `npm ci` in the project root and all 3 main Express functions)
-   1. Enter `npm start` to run the developer script*.
+   1. **If this is the first time setting up,** enter `yarn setup` (in the background, it runs `yarn install` in the project root and all 3 main Express functions)
+   1. **If this is NOT the first time setting up**, Enter `yarn update` to update the internal packages linked within this repository (`scoutradioz-utilities`, etc.) 
+   1. Enter `yarn dev` to run the developer script*.
 1. To edit files, browse in the Explorer tab (**Ctrl + Shift + E**) and open by left-clicking once.
 
-## Notepad++ and CMD windows
-1. Open **SourceTree**
-   1. Click **fetch** to check for any commits made via other computers
-   1. Click **pull** if there are any commits to get. _If there are no commits and nothing to push, skip steps c and d_
-   1. _If you have to merge:_ Under (**File Info**?) Click the text box to commit the merge between your code and the new code; and click **merge** to merge.
-   1. Click **push** to push your changes / merge to git.
-1. Open **cmd** or **PowerShell**
-1. To run Node.JS server and MongoDB
-   1. Open C:\users\Team102\workspace\ScoringApp-Serverless (Should be pinned to Quick Access)
-   1. **Shift + Right click** and **Open PowerShell window here**
-   1. Enter `npm setup` to update dependencies (in the background, it runs `npm ci` in the project root and all 3 main Express functions)
-   1. Enter `npm start` to run the developer script*.
-1. To edit files, open whatever you need in Notepad++.
+## For developers with access to the production database:
+### If you need to update your local database from prod
 
-## If you need to update the database
-1. Stop `mongod` if it's running (If you are running the developer script, stop it by pressing Ctrl + C twice)
-1. Delete the contents of C:\data\db (or wherever your user-set `MONGODB_PATH` environment variable points to).
-1. Open downloads folder; **Shift + Right click** and **Open PowerShell window here**
-1. Enter either:
-    - `mongodump --host {path to Atlas DB} --username {obfuscate} --password {obfuscate} --authenticationDatabase admin --db local`
-    - `mongodump --uri "{Full connection string}"`
-1. Enter `mongorestore --host localhost`
+1. Make sure `mongod` is running
+1. In Compass, connect to `mongodb://127.0.0.1:27017/`
+1. In Compass, drop the `app` database
+1. Open PowerShell or bash in some temporary folder that is NOT connected to an automatic cloud backup service
+1. Enter `mongodump --uri "{Full connection string to prod database}" --db prod`
+1. Enter `mongorestore ./dump/prod --db app`
 1. Close cmd or PowerShell
-1. Restart `mongod` or the developer script
+
+### If you need to update QA or Test from Prod
+
+1. Open PowerShell or bash in some temporary folder that is NOT connected to an automatic cloud backup service
+1. Delete `./dump/prod` and `./dump/qa` / `./dump/test` if they exist
+1. Back up QA or Test:
+	- `mongodump --uri "{Full connection string to qa or test database}"`
+1. Download prod:
+	- `mongodump --uri "{Full connection string to prod database}"`
+1. Connect to the remote database cluster in Compass
+1. Drop the QA or Test database
+1. Back in PowerShell or bash, enter `mongorestore --uri "{Full connection string to QA or Test database}" --db {qa or test} ./dump/prod` to upload the contents of `./dump/prod` (the prod database download) to the QA or Test database
+
   
 
 ## * Info on the developer script:
@@ -101,5 +96,3 @@ swap=6GB
 _(tune as needed)_
 
 ---
-
-# Notes
