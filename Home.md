@@ -24,4 +24,6 @@ todo
 
 ## **QR code sharing**
 
-_[Click here to pull up the QR code](https://raw.githubusercontent.com/FIRSTTeam102/scoutradioz/master/wiki/qr-code.png)_
+The following QR code leads to `https://scoutradioz.com`:
+
+[Click here to pull up the QR code](https://raw.githubusercontent.com/FIRSTTeam102/scoutradioz/master/wiki/qr-code.png)
