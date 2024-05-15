@@ -13,7 +13,7 @@ This is the homepage for developers and/or folks interested in the internals of 
     * [[General workflow|Dev Workflow]]
   * **App breakdown**
     * [[Function notes]]
-    * [[Data structures]]
+    * Data structures -- note: type declarations are in `scoutradioz-types/types.d.ts`
     * [[Routes|Code Routes]]
     * [[Views|Code Views]]
     * [[Styles|Code Styles]]
