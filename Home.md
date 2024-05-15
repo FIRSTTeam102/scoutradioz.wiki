@@ -14,15 +14,13 @@ Additional resources:
 
 If your team or organization would like to apply to be partners in the pre-beta, [please fill out this form](http://bit.ly/SR_request_eap) thanks!
 
-## **Docs**
+## How to use Scoutradioz
 
-  * **How to use the Scoring App**
-    * [[Useful pages for drive teams and spectators at an event|HowTo Event teams]]
-    * [[Instructions for scouts|HowTo Scouts]]
-    * [[Scouting Lead process instructions|HowTo Scouting Lead]]
-    * [[Team Management tasks|HowTo Team Management]]
-    * [[How to create the scouting form JSON|HowTo Form JSON]]
-  * [[Developer home page|Developer Homepage]]
+Documentation on how to **use** Scoutradioz is currently located on the [Team 102 wiki](https://wiki.team102.org/scoutradioz/start).
+
+## Developer documentation
+
+todo
 
 ## **QR code sharing**
 
