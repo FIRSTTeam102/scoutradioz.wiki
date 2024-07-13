@@ -10,11 +10,11 @@ Next:
 1. And then enter the repo url
 1. It'll take a while for the container to set up. Once it's ready, open a new terminal window (Ctrl + \`) and then run `yarn dev`. It may take a while to get started, but the website should launch and be accessible at http://localhost:3000.
 
+### Initial log-in
+
 As part of the docker setup process, a trimmed-down snapshot of the Scoutradioz database will be imported into a new volume on your local machine.
 This snapshot has data originally recorded from The Gearheads, but with all personal information removed and randomized usernames.
 The default org password is `password`. All users except for *00 Dev Account* are set to the **Scouter** permission level.
-
-### Initial log-in
 
 1. Once the app is running, open http://localhost:3000/ and log in
    - If you see the "2024 Week 0" homepage, click the 'Login' button _(or)_ use ≡ menu in the upper left to 'Change Organization' and then follow the next bullet
