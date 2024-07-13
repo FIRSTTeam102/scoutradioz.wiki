@@ -1,6 +1,6 @@
 ## Setting up with the Devcontainer (recommended workflow)
 
-To use the new Docker workflow, make sure to have [Visual Studio Code](https://code.visualstudio.com) and [Docker Desktop](https://www.docker.com/products/docker-desktop/) installed. ([MongoDB Compass](https://www.mongodb.com/try/download/compass) is additionally recommended but not required.)
+To use the new Docker workflow, make sure to have [Visual Studio Code](https://code.visualstudio.com) and [Docker Desktop](https://www.docker.com/products/docker-desktop/) installed. [MongoDB Compass](https://www.mongodb.com/try/download/compass) is additionally recommended but not required; if not Compass, install some other method to access the local Mongo database.
 
 > Special note: If you only have 8GB of RAM (as opposed to 16 or more), it's recommended that you specifically instruct WSL (Windows Subsystem for Linux) to use fixed amounts of memory - see the ** note at the bottom of this page.
 
@@ -28,7 +28,7 @@ The one major feature missing in the database snapshot is an API key for The Blu
 1. Create a TBA account: https://www.thebluealliance.com/account
 1. After signing in, navigate to *Read API Keys*. Create a new key and then copy the key (should look something like `Eejoa6qcahNOAhgMyMtkbU5cNt4bvPmt2r5XAl2a8f0XNdmNbYsLnosZnlOQijST`)
 1. Add the TBA Auth key to the database by doing the following:
-    1. While the database is running, connect to mongodb://localhost:27017 and navigate to the `app` database.
+    1. While the database is running, connect to mongodb://localhost:27017 using Compass _(or whatever Mongo DB utility you installed)_ and navigate to the `app` database.
     1. Click on the + button to create a collection. Name it `passwords`.
     ![image](https://github.com/FIRSTTeam102/scoutradioz/assets/11487870/ede0efff-f115-489c-9b5b-c087506ba5ab)
 
