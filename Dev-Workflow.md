@@ -12,7 +12,16 @@ Next:
 
 As part of the docker setup process, a trimmed-down snapshot of the Scoutradioz database will be imported into a new volume on your local machine.
 This snapshot has data originally recorded from The Gearheads, but with all personal information removed and randomized usernames.
-The default org password is `password`. All users except for *00 Dev Account* are set to the **Scouter** permission level. Log in to *00 Dev Account* and choose a password, and then that account will have **Global Admin** permission levels.
+The default org password is `password`. All users except for *00 Dev Account* are set to the **Scouter** permission level.
+
+### Initial log-in
+
+1. Once the app is running, open http://localhost:3000/ and log in
+   - If you see the "2024 Week 0" homepage, use ≡ menu in the upper left to 'Change Organization' _(or)_ click the 'Login' button
+   - If you're on the "Welcome to Scoutradioz" org selection page, make sue the middle option is selected, 'Logging in to Scout', then select the 'Login' button
+1. Log in to *00 Dev Account* and choose a password, and then that account will have **Global Admin** permission levels.
+
+### Setting up connecting to The Blue Alliance (TBA)
 
 The one major feature missing in the database snapshot is an API key for The Blue Alliance, so you will not be able to fetch data from TBA until you do the following:
 
