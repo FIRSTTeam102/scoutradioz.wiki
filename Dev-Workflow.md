@@ -1,4 +1,4 @@
-## Devcontainer (recommended workflow)
+## Setting up with the Devcontainer (recommended workflow)
 
 To use the new Docker workflow, make sure to have [Visual Studio Code](https://code.visualstudio.com) and [Docker Desktop](https://www.docker.com/products/docker-desktop/) installed. ([MongoDB Compass](https://www.mongodb.com/try/download/compass) is additionally recommended but not required.)
 
