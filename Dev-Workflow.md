@@ -47,9 +47,10 @@ The one major feature missing in the database snapshot is an API key for The Blu
 
 Check *\*Info on the developer script* at the bottom for more info on what happens behind the scenes with `yarn dev`.
 
-## Visual Studio Code
+## Resuming dev container development
+1. Open Docker Desktop
 1. Open **Visual Studio Code**
-1. _If ScoringApp-Serverless is not already open:_ **File > Open Folder** or **Ctrl + K, Ctrl + O;** then open the folder containing this repository
+1. _If 'scoutradioz in scoutradioz [Dev Container]' does not automatically open:_ **File > Open Folder** or **Ctrl + K, Ctrl + O;** then open the folder containing this repository
 1. **Ctrl + `** to open terminal
    1. Make sure either PowerShell or cmd is selected in the dropdown
    1. **If this is the first time setting up,** enter `yarn setup` (in the background, it runs `yarn install` in the project root and all 3 main Express functions)
