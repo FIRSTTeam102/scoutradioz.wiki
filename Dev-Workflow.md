@@ -6,8 +6,8 @@ To use the new Docker workflow, make sure to have [Visual Studio Code](https://c
 
 Next:
 
-1. Start VS Code and run Dev Containers: Clone Repository in Named Container Volume... from the Command Palette (F1).  [name it **Scoutradioz**]
-1. And then enter the repo url
+1. Start VS Code; hit F1 to open the Command Palette and run 'Dev Containers: Clone Repository in Named Container Volume' [name it **Scoutradioz**]
+1. And then enter the repo url (go to https://github.com/FIRSTTeam102/scoutradioz and in the green Code button, copy the HTTPS URL)
 1. It'll take a while for the container to set up. Once it's ready, open a new terminal window (Ctrl + \`) and then run `yarn dev`. It may take a while to get started, but the website should launch and be accessible at http://localhost:3000.
 
 ### Initial log-in
@@ -88,6 +88,8 @@ When installing VS Code for the first time, might as well install all the option
 When installing Git for Windows, use the defaults **except**:
 * Choose 'Checkout as-is, commit Unix-style endings'
 * Choose 'Use Windows default console window'
+
+Also in VS Code - in the Extensions, install "Dev Containers"
 
 ## * Info on the developer script:
 1. It will run all necessary scripts and commands inside child threads: 
