@@ -81,7 +81,13 @@ Check *\*Info on the developer script* at the bottom for more info on what happe
 1. Drop the QA or Test database
 1. Back in PowerShell or bash, enter `mongorestore --uri "{Full connection string to QA or Test database}" --db {qa or test} ./dump/prod` to upload the contents of `./dump/prod` (the prod database download) to the QA or Test database
 
-  
+## * Notes on VS Code installation
+
+When installing VS Code for the first time, might as well install all the options (checkboxes). Next: when you click on the 'source control' icon, click 'Download Git for Windows', download, and install.
+
+When installing Git for Windows, use the defaults **except**:
+* Choose 'Checkout as-is, commit Unix-style endings'
+* Choose 'Use Windows default console window'
 
 ## * Info on the developer script:
 1. It will run all necessary scripts and commands inside child threads: 
