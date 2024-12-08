@@ -53,7 +53,8 @@ Check *\*Info on the developer script* at the bottom for more info on what happe
 1. Open **Visual Studio Code**
 1. _If 'scoutradioz in scoutradioz [Dev Container]' does not automatically open:_ **File > Open Folder** or **Ctrl + K, Ctrl + O;** then open the folder containing this repository
 1. **Ctrl + `** to open terminal
-   1. Make sure either PowerShell or cmd is selected in the dropdown
+   <!-- JL note: Don't know why I put the "make sure powershell or cmd is selected" thing, especially in the devcontainer notes -->
+   <!-- 1. Make sure either PowerShell or cmd is selected in the dropdown -->
    1. **If this is the first time setting up,** enter `yarn setup` (in the background, it runs `yarn install` in the project root and all 3 main Express functions)
    1. **If this is NOT the first time setting up**, Enter `yarn update` to update the internal packages linked within this repository (`scoutradioz-utilities`, etc.) 
    1. Enter `yarn dev` to run the developer script*.
