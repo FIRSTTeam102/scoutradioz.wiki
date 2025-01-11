@@ -2,6 +2,8 @@
 
 To use the new Docker workflow, make sure to have [Visual Studio Code](https://code.visualstudio.com) and [Docker Desktop](https://www.docker.com/products/docker-desktop/) installed. [MongoDB Compass](https://www.mongodb.com/try/download/compass) is additionally recommended but not required; if not Compass, install some other method to access the local Mongo database.
 
+Make sure the _Dev Containers_ extension is installed in VS Code.
+
 > Special note: If you only have 8GB of RAM (as opposed to 16 or more), it's recommended that you specifically instruct WSL (Windows Subsystem for Linux) to use fixed amounts of memory - see the ** note at the bottom of this page.
 
 Next:
