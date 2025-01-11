@@ -85,6 +85,20 @@ Check *\*Info on the developer script* at the bottom for more info on what happe
 1. Drop the QA or Test database
 1. Back in PowerShell or bash, enter `mongorestore --uri "{Full connection string to QA or Test database}" --db {qa or test} ./dump/prod` to upload the contents of `./dump/prod` (the prod database download) to the QA or Test database
 
+### To be able to publish to AWS from the devcontainer:
+
+Docker does not by default mount your AWS credentials from a host machine to the remote containers volume, and the syntax to do so is different depending on the host OS. The simplest solution is to manually add your AWS credentials to the volume.
+
+1. In the AWS console, go to IAM and create an access key, and save the access key ID and secret access key.
+1. In a new terminal in your devcontainer, run `mkdir -p ~/.aws`, then `code ~/.aws/credentials`. This should open a new file in your current vs code instance.
+1. Enter your credentials file with the following syntax:
+    ```
+    [default]
+    aws_access_key_id=<key id>
+    aws_secret_access_key=<secret key>
+    ```
+1. Save and now AWS CLI should work properly.
+
 ## * Notes on VS Code installation
 
 When installing VS Code for the first time, might as well install all the options (checkboxes). Next: when you click on the 'source control' icon, click 'Download Git for Windows', download, and install.
