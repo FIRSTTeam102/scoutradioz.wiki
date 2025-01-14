@@ -24,6 +24,15 @@ The default org password is `password`. All users except for *00 Dev Account* ar
    - If you're on the "Welcome to Scoutradioz" org selection page, make sue the middle option is selected, 'Logging in to Scout', then select the 'Login' button
 1. Log in to *00 Dev Account* and choose a password, and then that account will have **Global Admin** permission levels.
 
+### 2025-01-13: Temporary additional steps
+
+We'll be updating the database image but in the short term, you can do a few additional steps.
+
+1. If you go to http://localhost:3000/frc102/reports/allteammetrics and you see the table - but there are no colors - you'll want to "recalculate derived metrics"
+   - Go to http://localhost:3000/frc102/manage
+   - Click 'Recalculate derived metrics' (under "Event data") - this will show a plain white screen with text like "SUCCESS - done in 230 ms ..."
+   - Now if you go to http://localhost:3000/frc102/manage the red-green heat map should be showing  👍
+
 ### Setting up connecting to The Blue Alliance (TBA)
 
 The one major feature missing in the database snapshot is an API key for The Blue Alliance, so you will not be able to fetch data from TBA until you do the following:
