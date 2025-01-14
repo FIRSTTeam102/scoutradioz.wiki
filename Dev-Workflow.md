@@ -50,6 +50,16 @@ The one major feature missing in the database snapshot is an API key for The Blu
 
 Check *\*Info on the developer script* at the bottom for more info on what happens behind the scenes with `yarn dev`.
 
+### Accessing your devcontainer from another device on the same network (e.g., a phone)
+
+From https://stackoverflow.com/questions/67983378/specify-listening-address-0-0-0-0-for-forwarded-port-in-vscode-remote-containers
+
+In VSCode settings, set the **Local Port Host** setting to "All Interfaces"
+> Remote: Local Port Host
+
+* If it's set to "localhost", devContainers forwarded ports will only listen to 127.0.0.1.
+* When set to "allInterfaces", it will listen to 0.0.0.0.
+
 ## Resuming dev container development
 1. Open Docker Desktop
 1. Open **Visual Studio Code**
@@ -61,16 +71,6 @@ Check *\*Info on the developer script* at the bottom for more info on what happe
    1. **If this is NOT the first time setting up**, Enter `yarn update` to update the internal packages linked within this repository (`scoutradioz-utilities`, etc.) 
    1. Enter `yarn dev` to run the developer script*.
 1. To edit files, browse in the Explorer tab (**Ctrl + Shift + E**) and open by left-clicking once.
-
-## Accessing your devcontainer from another device on the same network (e.g., a phone)
-
-From https://stackoverflow.com/questions/67983378/specify-listening-address-0-0-0-0-for-forwarded-port-in-vscode-remote-containers
-
-In VSCode settings, set the **Local Port Host** setting to "All Interfaces"
-> Remote: Local Port Host
-
-* If it's set to "localhost", devContainers forwarded ports will only listen to 127.0.0.1.
-* When set to "allInterfaces", it will listen to 0.0.0.0.
 
 ## For developers with access to the production database:
 ### If you need to update your local database from prod
