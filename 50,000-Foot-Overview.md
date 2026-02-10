@@ -5,7 +5,7 @@ Scouting is the process of a team member collecting robot performance data from 
 A Scout is a student team member who collects match and team data.
 
 ## What is the impact on a First Team performing scouting?
-In order to "Scout" team members must be dedicated to monitor and recording the desired data for each team for each match. Team members must be trained on how to properly Scout and to make sure the collected data is as accurate as possible. A minimum number of Scouts is 6 ... one for each robot in a match.
+In order to scout, team members must be dedicated to monitor and recording the desired data for each team for each match. Team members must be trained on how to properly scout and to make sure the collected data is as accurate as possible. A minimum number of Scouts is 6 ... one for each robot in a match.
 
 ## What data is collected?
 Two fundamental sets of data are collected. Pre-event, data on each team's robot is collected including capabilities, capacities, design choices photos and more. In-match data includes game performance statistics, goal accomplishment, scoring, failures and more. Because each season's goals are different, the actual data collected will vary. In addition, ScoutRadioz is configurable by each team to collect the data most valuable to them.
