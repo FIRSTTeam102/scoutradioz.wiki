@@ -8,6 +8,9 @@ Make sure the _Dev Containers_ extension is installed in VS Code.
 
 Next:
 
+1. Create an empty file in your home folder, `~/.aws/credentials`. This is for your AWS credentials and it will be mounted from the host machine to the devcontainer.
+1. If you are using Linux:
+    1.  Add the following environment variable: `export USERPROFILE=$HOME`. We had to use the Windows environment variable "USERPROFILE" to make the mount work on both systems.
 1. Start VS Code; hit F1 to open the Command Palette and run 'Dev Containers: Clone Repository in Named Container Volume'; enter the repo url (go to https://github.com/FIRSTTeam102/scoutradioz and in the green Code button, copy the HTTPS URL)
 1. Use the default container storage location, 'vsc-remote-containers'. When it asks for the folder name, name it **scoutradioz**
 1. It may take _loooong_ a while for the container to set up!
